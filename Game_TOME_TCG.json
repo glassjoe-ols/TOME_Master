@@ -9,12 +9,13 @@
         "formats": [
             {
                 "title": "Standard",
-                "gameplay": "Standard",
                 "gameModes": [],
                 "customCategories": [
                     "Main Character",
                     "Tale"
-                ]
+                ],
+                "gameplay": "Standard",
+                "deckRuleset": "Classic"
             }
         ],
         "costCurveIgnoredTypes": [
@@ -141,15 +142,18 @@
                     "Tale": {
                         "isHidden": "yes",
                         "height": 15,
-                        "alignment": "START",
+                        "alignment": "DECK",
                         "noAutoPayTo": true,
                         "displayedTitle": "Tale Deck"
                     }
                 },
                 "categoriesAlreadyOnBoard": [
-                    "Main Characters",
-                    "Tale"
-                ]
+                    "Tale",
+                    "Main Character->MainCharacters"
+                ],
+                "autoPlayFromHand": {
+                    "Tale": "Mana"
+                }
             },
             "beforeGameStart": {
                 "initialBoardSetup": []
