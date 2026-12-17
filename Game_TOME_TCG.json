@@ -10,7 +10,11 @@
             {
                 "title": "Standard",
                 "gameplay": "Standard",
-                "gameModes": []
+                "gameModes": [],
+                "customCategories": [
+                    "Main Character",
+                    "Tale"
+                ]
             }
         ],
         "costCurveIgnoredTypes": [
@@ -90,7 +94,7 @@
                             "isSymmetricalForOpponents": true,
                             "content": [
                                 {
-                                    "section": "Tales",
+                                    "section": "Tale",
                                     "style": {
                                         "width": "13vh"
                                     }
@@ -134,10 +138,12 @@
                         "height": 13,
                         "alignment": "START"
                     },
-                    "Tales": {
+                    "Tale": {
                         "isHidden": "yes",
                         "height": 15,
-                        "alignment": "START"
+                        "alignment": "START",
+                        "noAutoPayTo": true,
+                        "displayedTitle": "Tale Deck"
                     }
                 },
                 "categoriesAlreadyOnBoard": [
