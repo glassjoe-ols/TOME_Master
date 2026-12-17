@@ -7,7 +7,7 @@
                 "name": "...Or Does It?",
                 "type": "Plot",
                 "cost": "-",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Or%20Does%20It.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Or%20Does%20It.png",
                 "isHorizontal": false
             }
         },
@@ -29,7 +29,7 @@
                 "name": "At the Ready",
                 "type": "Condition",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/At%20the%20Ready.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/At%20the%20Ready.png",
                 "isHorizontal": false
             }
         },
@@ -51,7 +51,7 @@
                 "name": "Bag of Coin",
                 "type": "Tool",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Bag%20of%20Coin.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Bag%20of%20Coin.png",
                 "isHorizontal": false
             }
         },
@@ -73,7 +73,7 @@
                 "name": "Bloodied",
                 "type": "Condition",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Bloodied.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Bloodied.png",
                 "isHorizontal": false
             }
         },
@@ -95,7 +95,7 @@
                 "name": "Bruised",
                 "type": "Condition",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Bruised.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Bruised.png",
                 "isHorizontal": false
             }
         },
@@ -117,7 +117,7 @@
                 "name": "Claiming the Mantle",
                 "type": "Plot",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Claiming%20the%20Mantle.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Claiming%20the%20Mantle.png",
                 "isHorizontal": false
             }
         },
@@ -139,7 +139,7 @@
                 "name": "All According to Plan",
                 "type": "Plot",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/All%20According%20to%20Plan.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/All%20According%20to%20Plan.png",
                 "isHorizontal": false
             }
         },
@@ -161,7 +161,7 @@
                 "name": "Ambush",
                 "type": "Plot",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Ambush.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Ambush.png",
                 "isHorizontal": false
             }
         },
@@ -183,7 +183,7 @@
                 "name": "And so the Story Ends\u2026",
                 "type": "Plot",
                 "cost": "-",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/And%20so%20the%20Story%20Ends\u2026.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/And%20so%20the%20Story%20Ends\u2026.png",
                 "isHorizontal": false
             }
         },
@@ -205,7 +205,7 @@
                 "name": "Anticipating",
                 "type": "Condition",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Anticipating.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Anticipating.png",
                 "isHorizontal": false
             }
         },
@@ -227,7 +227,7 @@
                 "name": "Anywhere but There",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Anywhere%20but%20There.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Anywhere%20but%20There.png",
                 "isHorizontal": false
             }
         },
@@ -249,7 +249,7 @@
                 "name": "Beneath the Red, Dawn",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Beneath%20the%20Red%20Dawn.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Beneath%20the%20Red%20Dawn.png",
                 "isHorizontal": false
             }
         },
@@ -271,7 +271,7 @@
                 "name": "Beneath the Red, Dusk",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Beneath%20the%20Red%20Dusk.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Beneath%20the%20Red%20Dusk.png",
                 "isHorizontal": false
             }
         },
@@ -293,7 +293,7 @@
                 "name": "Caiden Ronasee's Sword",
                 "type": "Legendary Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Caiden%20Ronasees%20Sword.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Caiden%20Ronasees%20Sword.png",
                 "isHorizontal": false
             }
         },
@@ -315,7 +315,7 @@
                 "name": "Call the Council Late",
                 "type": "Plot",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Call%20the%20Council%20Late.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Call%20the%20Council%20Late.png",
                 "isHorizontal": false
             }
         },
@@ -337,7 +337,7 @@
                 "name": "Calming Pressence",
                 "type": "Condition",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Calming%20Pressence.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Calming%20Pressence.png",
                 "isHorizontal": false
             }
         },
@@ -359,7 +359,7 @@
                 "name": "Confidant's Patience",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Confidants%20Patience.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Confidants%20Patience.png",
                 "isHorizontal": false
             }
         },
@@ -381,7 +381,7 @@
                 "name": "Council Chambers",
                 "type": "Setting",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Council%20Chambers.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Council%20Chambers.png",
                 "isHorizontal": false
             }
         },
@@ -403,7 +403,7 @@
                 "name": "Council Courtroom",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Council%20Courtroom.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Council%20Courtroom.png",
                 "isHorizontal": false
             }
         },
@@ -425,7 +425,7 @@
                 "name": "Council Sigil Pin",
                 "type": "Legendary Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Council%20Sigil%20Pin.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Council%20Sigil%20Pin.png",
                 "isHorizontal": false
             }
         },
@@ -447,7 +447,7 @@
                 "name": "Packed Lunch, Made with Love",
                 "type": "Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Packed%20Lunch%20Made%20with%20Love.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Packed%20Lunch%20Made%20with%20Love.png",
                 "isHorizontal": false
             }
         },
@@ -469,7 +469,7 @@
                 "name": "Daily Post",
                 "type": "Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Daily%20Post.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Daily%20Post.png",
                 "isHorizontal": false
             }
         },
@@ -491,7 +491,7 @@
                 "name": "Death of a Hero",
                 "type": "Plot",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Death%20of%20a%20Hero.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Death%20of%20a%20Hero.png",
                 "isHorizontal": false
             }
         },
@@ -513,7 +513,7 @@
                 "name": "Destiny's Moment",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Destinys%20Moment.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Destinys%20Moment.png",
                 "isHorizontal": false
             }
         },
@@ -535,7 +535,7 @@
                 "name": "Dirtied",
                 "type": "Condition",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Dirtied.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Dirtied.png",
                 "isHorizontal": false
             }
         },
@@ -557,7 +557,7 @@
                 "name": "Display of Affection",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Display%20of%20Affection.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Display%20of%20Affection.png",
                 "isHorizontal": false
             }
         },
@@ -579,7 +579,7 @@
                 "name": "Fishing Pole",
                 "type": "Tool",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Fishing%20Pole.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Fishing%20Pole.png",
                 "isHorizontal": false
             }
         },
@@ -601,7 +601,7 @@
                 "name": "Under Duress",
                 "type": "Condition",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Under%20Duress.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Under%20Duress.png",
                 "isHorizontal": false
             }
         },
@@ -623,7 +623,7 @@
                 "name": "Grandfathers' Council Chambers",
                 "type": "Setting",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Grandfathers%20Council%20Chambers.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Grandfathers%20Council%20Chambers.png",
                 "isHorizontal": false
             }
         },
@@ -645,7 +645,7 @@
                 "name": "Guard's Uniform",
                 "type": "Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Guards%20Uniform.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Guards%20Uniform.png",
                 "isHorizontal": false
             }
         },
@@ -667,7 +667,7 @@
                 "name": "For the Offcut King!",
                 "type": "Instant",
                 "cost": "8.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/For%20the%20Offcut%20King.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/For%20the%20Offcut%20King.png",
                 "isHorizontal": false
             }
         },
@@ -689,7 +689,7 @@
                 "name": "Haru's Postbag",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Harus%20Postbag.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Harus%20Postbag.png",
                 "isHorizontal": false
             }
         },
@@ -711,7 +711,7 @@
                 "name": "Hoarse",
                 "type": "Condition",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hoarse.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hoarse.png",
                 "isHorizontal": false
             }
         },
@@ -733,7 +733,7 @@
                 "name": "Insomniac",
                 "type": "Condition",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Insomniac.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Insomniac.png",
                 "isHorizontal": false
             }
         },
@@ -755,7 +755,7 @@
                 "name": "Hero's Grave",
                 "type": "Legendary Tool",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Heros%20Grave.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Heros%20Grave.png",
                 "isHorizontal": false
             }
         },
@@ -777,7 +777,7 @@
                 "name": "Job Hunting",
                 "type": "Plot",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Job%20Hunting.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Job%20Hunting.png",
                 "isHorizontal": false
             }
         },
@@ -799,7 +799,7 @@
                 "name": "Hidden in Plain Sight",
                 "type": "Condition",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hidden%20in%20Plain%20Sight.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hidden%20in%20Plain%20Sight.png",
                 "isHorizontal": false
             }
         },
@@ -821,7 +821,7 @@
                 "name": "Hope's Renewal",
                 "type": "Instant",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hopes%20Renewal.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hopes%20Renewal.png",
                 "isHorizontal": false
             }
         },
@@ -843,7 +843,7 @@
                 "name": "I'm the Main Character Now!",
                 "type": "Instant",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Im%20the%20Main%20Character%20Now.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Im%20the%20Main%20Character%20Now.png",
                 "isHorizontal": false
             }
         },
@@ -865,7 +865,7 @@
                 "name": "It cannot be!",
                 "type": "Plot",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/It%20cannot%20be.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/It%20cannot%20be.png",
                 "isHorizontal": false
             }
         },
@@ -887,7 +887,7 @@
                 "name": "Kili's Makeshift Outfit",
                 "type": "Plot",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Kilis%20Makeshift%20Outfit.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Kilis%20Makeshift%20Outfit.png",
                 "isHorizontal": false
             }
         },
@@ -909,7 +909,7 @@
                 "name": "Kili's Blades",
                 "type": "Legendary Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Kilis%20Blades.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Kilis%20Blades.png",
                 "isHorizontal": false
             }
         },
@@ -931,7 +931,7 @@
                 "name": "King Adelbert's Orphanage",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/King%20Adelberts%20Orphanage.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/King%20Adelberts%20Orphanage.png",
                 "isHorizontal": false
             }
         },
@@ -953,7 +953,7 @@
                 "name": "Lili's Bow",
                 "type": "Legendary Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lilis%20Bow.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lilis%20Bow.png",
                 "isHorizontal": false
             }
         },
@@ -975,7 +975,7 @@
                 "name": "Lordren's Crossbow",
                 "type": "Legendary Tool",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lordrens%20Crossbow.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lordrens%20Crossbow.png",
                 "isHorizontal": false
             }
         },
@@ -997,7 +997,7 @@
                 "name": "Loyal to a Fault",
                 "type": "Condition",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Loyal%20to%20a%20Fault.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Loyal%20to%20a%20Fault.png",
                 "isHorizontal": false
             }
         },
@@ -1019,7 +1019,7 @@
                 "name": "Melody",
                 "type": "Legendary Tool",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Melody.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Melody.png",
                 "isHorizontal": false
             }
         },
@@ -1041,7 +1041,7 @@
                 "name": "Memory of Margeret Vycke's Love",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Memory%20of%20Margeret%20Vyckes%20Love.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Memory%20of%20Margeret%20Vyckes%20Love.png",
                 "isHorizontal": false
             }
         },
@@ -1063,7 +1063,7 @@
                 "name": "Mentor's Warning",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Mentors%20Warning.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Mentors%20Warning.png",
                 "isHorizontal": false
             }
         },
@@ -1085,7 +1085,7 @@
                 "name": "Mortal Wound",
                 "type": "Condition",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Mortal%20Wound.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Mortal%20Wound.png",
                 "isHorizontal": false
             }
         },
@@ -1107,7 +1107,7 @@
                 "name": "My Safe Space at Home",
                 "type": "Setting",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/My%20Safe%20Space%20at%20Home.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/My%20Safe%20Space%20at%20Home.png",
                 "isHorizontal": false
             }
         },
@@ -1129,7 +1129,7 @@
                 "name": "Nara's Hammer",
                 "type": "Legendary Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Naras%20Hammer.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Naras%20Hammer.png",
                 "isHorizontal": false
             }
         },
@@ -1151,7 +1151,7 @@
                 "name": "The 13th's Weapon, Dawnseeker",
                 "type": "Legendary Tool",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%2013ths%20Weapon%20Dawnseeker.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%2013ths%20Weapon%20Dawnseeker.png",
                 "isHorizontal": false
             }
         },
@@ -1173,7 +1173,7 @@
                 "name": "The 12th's Weapon, Fate's Guide",
                 "type": "Legendary Tool",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%2012ths%20Weapon%20Fates%20Guide.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%2012ths%20Weapon%20Fates%20Guide.png",
                 "isHorizontal": false
             }
         },
@@ -1195,7 +1195,7 @@
                 "name": "Blade from the Lowest Darkness",
                 "type": "Legendary Tool",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Blade%20from%20the%20Lowest%20Darkness.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Blade%20from%20the%20Lowest%20Darkness.png",
                 "isHorizontal": false
             }
         },
@@ -1217,7 +1217,7 @@
                 "name": "Together with Friends",
                 "type": "Setting",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Together%20with%20Friends.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Together%20with%20Friends.png",
                 "isHorizontal": false
             }
         },
@@ -1239,7 +1239,7 @@
                 "name": "Our Hideaway",
                 "type": "Setting",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Our%20Hideaway.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Our%20Hideaway.png",
                 "isHorizontal": false
             }
         },
@@ -1261,7 +1261,7 @@
                 "name": "Past & Future",
                 "type": "Instant",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Past%20&%20Future.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Past%20&%20Future.png",
                 "isHorizontal": false
             }
         },
@@ -1283,7 +1283,7 @@
                 "name": "Plans within Plans",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Plans%20within%20Plans.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Plans%20within%20Plans.png",
                 "isHorizontal": false
             }
         },
@@ -1305,7 +1305,7 @@
                 "name": "On the Hunt",
                 "type": "Condition",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/On%20the%20Hunt.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/On%20the%20Hunt.png",
                 "isHorizontal": false
             }
         },
@@ -1327,7 +1327,7 @@
                 "name": "Razak's Blade",
                 "type": "Legendary Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Razaks%20Blade.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Razaks%20Blade.png",
                 "isHorizontal": false
             }
         },
@@ -1349,7 +1349,7 @@
                 "name": "Reunion of the 12th's Party",
                 "type": "Instant",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Reunion%20of%20the%2012ths%20Party.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Reunion%20of%20the%2012ths%20Party.png",
                 "isHorizontal": false
             }
         },
@@ -1371,7 +1371,7 @@
                 "name": "Rising Loaf, Bakery",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Rising%20Loaf%20Bakery.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Rising%20Loaf%20Bakery.png",
                 "isHorizontal": false
             }
         },
@@ -1393,7 +1393,7 @@
                 "name": "Scorned",
                 "type": "Condition",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Scorned.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Scorned.png",
                 "isHorizontal": false
             }
         },
@@ -1415,7 +1415,7 @@
                 "name": "Sealed Heroic Thrones",
                 "type": "Tool",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Sealed%20Heroic%20Thrones.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Sealed%20Heroic%20Thrones.png",
                 "isHorizontal": false
             }
         },
@@ -1437,7 +1437,7 @@
                 "name": "Secret Exit",
                 "type": "Tool",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Secret%20Exit.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Secret%20Exit.png",
                 "isHorizontal": false
             }
         },
@@ -1459,7 +1459,7 @@
                 "name": "Speaker of the Room",
                 "type": "Condition",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Speaker%20of%20the%20Room.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Speaker%20of%20the%20Room.png",
                 "isHorizontal": false
             }
         },
@@ -1481,7 +1481,7 @@
                 "name": "Tell Old Stories",
                 "type": "Instant",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Tell%20Old%20Stories.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tell%20Old%20Stories.png",
                 "isHorizontal": false
             }
         },
@@ -1503,7 +1503,7 @@
                 "name": "Tenzin Matar's Council Chambers",
                 "type": "Setting",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Tenzin%20Matars%20Council%20Chambers.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tenzin%20Matars%20Council%20Chambers.png",
                 "isHorizontal": false
             }
         },
@@ -1525,7 +1525,7 @@
                 "name": "The 12th's Heroic Throne",
                 "type": "Legendary Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%2012ths%20Heroic%20Throne.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%2012ths%20Heroic%20Throne.png",
                 "isHorizontal": false
             }
         },
@@ -1547,7 +1547,7 @@
                 "name": "The City is a Big Place",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20City%20is%20a%20Big%20Place.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20City%20is%20a%20Big%20Place.png",
                 "isHorizontal": false
             }
         },
@@ -1569,7 +1569,7 @@
                 "name": "The Council is in Session",
                 "type": "Instant",
                 "cost": "1X",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Council%20is%20in%20Session.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Council%20is%20in%20Session.png",
                 "isHorizontal": false
             }
         },
@@ -1591,7 +1591,7 @@
                 "name": "The Darkened Hall",
                 "type": "Setting",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Darkened%20Hall.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Darkened%20Hall.png",
                 "isHorizontal": false
             }
         },
@@ -1613,7 +1613,7 @@
                 "name": "The Isles of Zellni",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Isles%20of%20Zellni.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Isles%20of%20Zellni.png",
                 "isHorizontal": false
             }
         },
@@ -1635,7 +1635,7 @@
                 "name": "The Next Act",
                 "type": "Plot",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Next%20Act.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Next%20Act.png",
                 "isHorizontal": false
             }
         },
@@ -1657,7 +1657,7 @@
                 "name": "The Place Within",
                 "type": "Setting",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Place%20Within.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Place%20Within.png",
                 "isHorizontal": false
             }
         },
@@ -1679,7 +1679,7 @@
                 "name": "The Reaper is Close",
                 "type": "Instant",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Reaper%20is%20Close.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Reaper%20is%20Close.png",
                 "isHorizontal": false
             }
         },
@@ -1701,7 +1701,7 @@
                 "name": "Time Dilation",
                 "type": "Plot",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Time%20Dilation.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Time%20Dilation.png",
                 "isHorizontal": false
             }
         },
@@ -1723,7 +1723,7 @@
                 "name": "Tuck's Crown",
                 "type": "Legendary Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Tucks%20Crown.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tucks%20Crown.png",
                 "isHorizontal": false
             }
         },
@@ -1745,7 +1745,7 @@
                 "name": "Tulip's Engagement Ring",
                 "type": "Legendary Tool",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Tulips%20Engagement%20Ring.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tulips%20Engagement%20Ring.png",
                 "isHorizontal": false
             }
         },
@@ -1767,7 +1767,7 @@
                 "name": "Unbidden",
                 "type": "Condition",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Unbidden.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Unbidden.png",
                 "isHorizontal": false
             }
         },
@@ -1789,7 +1789,7 @@
                 "name": "Whispers of Wind, Tailor Shop",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Whispers%20of%20Wind%20Tailor%20Shop.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Whispers%20of%20Wind%20Tailor%20Shop.png",
                 "isHorizontal": false
             }
         },
@@ -1811,7 +1811,7 @@
                 "name": "Wilcox Grittet's Council Chambers",
                 "type": "Setting",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Wilcox%20Grittets%20Council%20Chambers.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Wilcox%20Grittets%20Council%20Chambers.png",
                 "isHorizontal": false
             }
         },
@@ -1833,7 +1833,7 @@
                 "name": "Writing a Tale of their Own",
                 "type": "Condition",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Writing%20a%20Tale%20of%20their%20Own.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Writing%20a%20Tale%20of%20their%20Own.png",
                 "isHorizontal": false
             }
         },
@@ -1855,7 +1855,7 @@
                 "name": "Melody's Guardian",
                 "type": "Character-Minor",
                 "cost": "10.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Melodys%20Guardian.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Melodys%20Guardian.png",
                 "isHorizontal": false
             }
         },
@@ -1877,7 +1877,7 @@
                 "name": "Caiden Ronasee, Grandfather",
                 "type": "Character-Major",
                 "cost": "8.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Caiden%20Ronasee%20Grandfather.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Caiden%20Ronasee%20Grandfather.png",
                 "isHorizontal": false
             }
         },
@@ -1899,7 +1899,7 @@
                 "name": "Cedric, Southern Messenger",
                 "type": "Character-Minor",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Cedric%20Southern%20Messenger.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Cedric%20Southern%20Messenger.png",
                 "isHorizontal": false
             }
         },
@@ -1921,7 +1921,7 @@
                 "name": "Tenzin Matar, Councilman",
                 "type": "Character-Major",
                 "cost": "8.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Tenzin%20Matar%20Councilman.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tenzin%20Matar%20Councilman.png",
                 "isHorizontal": false
             }
         },
@@ -1943,7 +1943,7 @@
                 "name": "Wilcox Grittet, Councilman",
                 "type": "Character-Major",
                 "cost": "8.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Wilcox%20Grittet%20Councilman.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Wilcox%20Grittet%20Councilman.png",
                 "isHorizontal": false
             }
         },
@@ -1965,7 +1965,7 @@
                 "name": "Unseen Guardians",
                 "type": "Character-Minor",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Unseen%20Guardians.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Unseen%20Guardians.png",
                 "isHorizontal": false
             }
         },
@@ -1987,7 +1987,7 @@
                 "name": "Adan, Challenging Hunter",
                 "type": "Character-Minor",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Adan%20Challenging%20Hunter.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Adan%20Challenging%20Hunter.png",
                 "isHorizontal": false
             }
         },
@@ -2009,7 +2009,7 @@
                 "name": "Kili Vycke, Member of the 13th Hero's Party",
                 "type": "Character-Major",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Kili%20Vycke%20Member%20of%20the%2013th%20Heros%20Party.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Kili%20Vycke%20Member%20of%20the%2013th%20Heros%20Party.png",
                 "isHorizontal": false
             }
         },
@@ -2031,7 +2031,7 @@
                 "name": "Lili Grittet, Member of the 13th Hero's Party",
                 "type": "Character-Major",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lili%20Grittet%20Member%20of%20the%2013th%20Heros%20Party.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lili%20Grittet%20Member%20of%20the%2013th%20Heros%20Party.png",
                 "isHorizontal": false
             }
         },
@@ -2053,7 +2053,7 @@
                 "name": "Martin Ronasee, Elder Brother",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Martin%20Ronasee%20Elder%20Brother.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Martin%20Ronasee%20Elder%20Brother.png",
                 "isHorizontal": false
             }
         },
@@ -2075,7 +2075,7 @@
                 "name": "Haru Ronasee, The 13th Hero",
                 "type": "Character-Major",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Haru%20Ronasee%20The%2013th%20Hero.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Haru%20Ronasee%20The%2013th%20Hero.png",
                 "isHorizontal": false
             }
         },
@@ -2097,7 +2097,7 @@
                 "name": "Drion, Hero of the Past",
                 "type": "Character-Major",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Drion%20Hero%20of%20the%20Past.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Drion%20Hero%20of%20the%20Past.png",
                 "isHorizontal": false
             }
         },
@@ -2119,7 +2119,7 @@
                 "name": "Razak, Seeker of Melody",
                 "type": "Character-Major",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Razak%20Seeker%20of%20Melody.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Razak%20Seeker%20of%20Melody.png",
                 "isHorizontal": false
             }
         },
@@ -2141,7 +2141,7 @@
                 "name": "Nara Matar, Member of the 13th Hero's Party",
                 "type": "Character-Major",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Nara%20Matar%20Member%20of%20the%2013th%20Heros%20Party.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Nara%20Matar%20Member%20of%20the%2013th%20Heros%20Party.png",
                 "isHorizontal": false
             }
         },
@@ -2163,7 +2163,7 @@
                 "name": "Sigismund, Council Guardian",
                 "type": "Character-Minor",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Sigismund%20Council%20Guardian.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Sigismund%20Council%20Guardian.png",
                 "isHorizontal": false
             }
         },
@@ -2185,7 +2185,7 @@
                 "name": "Siltcarr Council Members",
                 "type": "Character-Stock",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Council%20Members.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Council%20Members.png",
                 "isHorizontal": false
             }
         },
@@ -2207,7 +2207,7 @@
                 "name": "Gerozima, Appointed Leader of the Guard",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Gerozima%20Appointed%20Leader%20of%20the%20Guard.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Gerozima%20Appointed%20Leader%20of%20the%20Guard.png",
                 "isHorizontal": false
             }
         },
@@ -2229,7 +2229,7 @@
                 "name": "Razak's Swordsman",
                 "type": "Character-Stock",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Razaks%20Swordsman.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Razaks%20Swordsman.png",
                 "isHorizontal": false
             }
         },
@@ -2251,7 +2251,7 @@
                 "name": "Tuck, King of Kids",
                 "type": "Character-Minor",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Tuck%20King%20of%20Kids.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tuck%20King%20of%20Kids.png",
                 "isHorizontal": false
             }
         },
@@ -2273,7 +2273,7 @@
                 "name": "Returning Messenger",
                 "type": "Character-Stock",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Returning%20Messenger.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Returning%20Messenger.png",
                 "isHorizontal": false
             }
         },
@@ -2295,7 +2295,7 @@
                 "name": "Drion, Last Stand",
                 "type": "Character-Major",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Drion%20Last%20Stand.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Drion%20Last%20Stand.png",
                 "isHorizontal": false
             }
         },
@@ -2317,7 +2317,7 @@
                 "name": "Gangmate with the Heart of a Child",
                 "type": "Character-Stock",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Gangmate%20with%20the%20Heart%20of%20a%20Child.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Gangmate%20with%20the%20Heart%20of%20a%20Child.png",
                 "isHorizontal": false
             }
         },
@@ -2339,7 +2339,7 @@
                 "name": "Gregory, Night Watchman",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Gregory%20Night%20Watchman.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Gregory%20Night%20Watchman.png",
                 "isHorizontal": false
             }
         },
@@ -2361,7 +2361,7 @@
                 "name": "Haru Ronasee, Seeking Guidence",
                 "type": "Character-Major",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Haru%20Ronasee%20Seeking%20Guidence.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Haru%20Ronasee%20Seeking%20Guidence.png",
                 "isHorizontal": false
             }
         },
@@ -2383,7 +2383,7 @@
                 "name": "Hidden Market's Agent",
                 "type": "Character-Stock",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hidden%20Markets%20Agent.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hidden%20Markets%20Agent.png",
                 "isHorizontal": false
             }
         },
@@ -2405,7 +2405,7 @@
                 "name": "Jonathan, Chief Market Financier",
                 "type": "Character-Minor",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Jonathan%20Chief%20Market%20Financier.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Jonathan%20Chief%20Market%20Financier.png",
                 "isHorizontal": false
             }
         },
@@ -2427,7 +2427,7 @@
                 "name": "Kili Vycke, Concered Friend",
                 "type": "Character-Major",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Kili%20Vycke%20Concered%20Friend.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Kili%20Vycke%20Concered%20Friend.png",
                 "isHorizontal": false
             }
         },
@@ -2449,7 +2449,7 @@
                 "name": "Lili Grittet, Reliable Friend",
                 "type": "Character-Major",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lili%20Grittet%20Reliable%20Friend.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lili%20Grittet%20Reliable%20Friend.png",
                 "isHorizontal": false
             }
         },
@@ -2471,7 +2471,7 @@
                 "name": "Malcolm Grittet, Father of 2",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Malcolm%20Grittet%20Father%20of%202.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Malcolm%20Grittet%20Father%20of%202.png",
                 "isHorizontal": false
             }
         },
@@ -2493,7 +2493,7 @@
                 "name": "Nara Matar, Confidant",
                 "type": "Character-Major",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Nara%20Matar%20Confidant.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Nara%20Matar%20Confidant.png",
                 "isHorizontal": false
             }
         },
@@ -2515,7 +2515,7 @@
                 "name": "Razak, Killer of the 12th",
                 "type": "Character-Major",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Razak%20Killer%20of%20the%2012th.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Razak%20Killer%20of%20the%2012th.png",
                 "isHorizontal": false
             }
         },
@@ -2537,7 +2537,7 @@
                 "name": "Vincent, Chief Market Enforcer",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Vincent%20Chief%20Market%20Enforcer.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Vincent%20Chief%20Market%20Enforcer.png",
                 "isHorizontal": false
             }
         },
@@ -2559,7 +2559,7 @@
                 "name": "Yowme, Tuck's Oldest Mate",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Yowme%20Tucks%20Oldest%20Mate.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Yowme%20Tucks%20Oldest%20Mate.png",
                 "isHorizontal": false
             }
         },
@@ -2581,7 +2581,7 @@
                 "name": "Bao Matar, Tormentor",
                 "type": "Character-Minor",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Bao%20Matar%20Tormentor.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Bao%20Matar%20Tormentor.png",
                 "isHorizontal": false
             }
         },
@@ -2603,7 +2603,7 @@
                 "name": "Council Chamber Guards",
                 "type": "Character-Stock",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Council%20Chamber%20Guards.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Council%20Chamber%20Guards.png",
                 "isHorizontal": false
             }
         },
@@ -2625,7 +2625,7 @@
                 "name": "Donald, Friendly Guard",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Donald%20Friendly%20Guard.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Donald%20Friendly%20Guard.png",
                 "isHorizontal": false
             }
         },
@@ -2647,7 +2647,7 @@
                 "name": "Cora Grittet, Scorner",
                 "type": "Character-Minor",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Cora%20Grittet%20Scorner.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Cora%20Grittet%20Scorner.png",
                 "isHorizontal": false
             }
         },
@@ -2669,7 +2669,7 @@
                 "name": "Razak's Archer",
                 "type": "Character-Stock",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Razaks%20Archer.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Razaks%20Archer.png",
                 "isHorizontal": false
             }
         },
@@ -2691,7 +2691,7 @@
                 "name": "Jin, Owner of the Rising Loaf",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Jin%20Owner%20of%20the%20Rising%20Loaf.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Jin%20Owner%20of%20the%20Rising%20Loaf.png",
                 "isHorizontal": false
             }
         },
@@ -2713,7 +2713,7 @@
                 "name": "Mistrel, Council Chambers Aide",
                 "type": "Character-Minor",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Mistrel%20Council%20Chambers%20Aide.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Mistrel%20Council%20Chambers%20Aide.png",
                 "isHorizontal": false
             }
         },
@@ -2735,7 +2735,7 @@
                 "name": "Raltem, Honest Businessman",
                 "type": "Character-Minor",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Raltem%20Honest%20Businessman.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Raltem%20Honest%20Businessman.png",
                 "isHorizontal": false
             }
         },
@@ -2757,7 +2757,7 @@
                 "name": "Roger, Siltcarr's Hunt Leader",
                 "type": "Character-Minor",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Roger%20Siltcarrs%20Hunt%20Leader.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Roger%20Siltcarrs%20Hunt%20Leader.png",
                 "isHorizontal": false
             }
         },
@@ -2779,7 +2779,7 @@
                 "name": "Shadowstalkers",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Shadowstalkers.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Shadowstalkers.png",
                 "isHorizontal": false
             }
         },
@@ -2801,7 +2801,7 @@
                 "name": "Siltcarr Apothocary",
                 "type": "Character-Stock",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Apothocary.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Apothocary.png",
                 "isHorizontal": false
             }
         },
@@ -2823,7 +2823,7 @@
                 "name": "Siltcarr Farmers",
                 "type": "Character-Stock",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Farmers.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Farmers.png",
                 "isHorizontal": false
             }
         },
@@ -2845,7 +2845,7 @@
                 "name": "Twili Ronasee, Younger Sister",
                 "type": "Character-Minor",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Twili%20Ronasee%20Younger%20Sister.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Twili%20Ronasee%20Younger%20Sister.png",
                 "isHorizontal": false
             }
         },
@@ -2867,7 +2867,7 @@
                 "name": "Winston, Ronasee Steed",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Winston%20Ronasee%20Steed.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Winston%20Ronasee%20Steed.png",
                 "isHorizontal": false
             }
         },
@@ -2889,7 +2889,7 @@
                 "name": "Yeon Ronasee, Elder Sister",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Yeon%20Ronasee%20Elder%20Sister.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Yeon%20Ronasee%20Elder%20Sister.png",
                 "isHorizontal": false
             }
         },
@@ -2911,7 +2911,7 @@
                 "name": "Black Market Guard",
                 "type": "Character-Stock",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Black%20Market%20Guard.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Black%20Market%20Guard.png",
                 "isHorizontal": false
             }
         },
@@ -2933,7 +2933,7 @@
                 "name": "Cooerced Merchant",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Cooerced%20Merchant.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Cooerced%20Merchant.png",
                 "isHorizontal": false
             }
         },
@@ -2955,7 +2955,7 @@
                 "name": "Cynthia, Peddler",
                 "type": "Character-Minor",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Cynthia%20Peddler.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Cynthia%20Peddler.png",
                 "isHorizontal": false
             }
         },
@@ -2977,7 +2977,7 @@
                 "name": "Siltcarr Bard",
                 "type": "Character-Stock",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Bard.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Bard.png",
                 "isHorizontal": false
             }
         },
@@ -2999,7 +2999,7 @@
                 "name": "Douglas, Miller",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Douglas%20Miller.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Douglas%20Miller.png",
                 "isHorizontal": false
             }
         },
@@ -3021,7 +3021,7 @@
                 "name": "Drion, A Dying Hero",
                 "type": "Character-Major",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Drion%20A%20Dying%20Hero.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Drion%20A%20Dying%20Hero.png",
                 "isHorizontal": false
             }
         },
@@ -3043,7 +3043,7 @@
                 "name": "Those who Hide in the Dark",
                 "type": "Character-Minor",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Those%20who%20Hide%20in%20the%20Dark.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Those%20who%20Hide%20in%20the%20Dark.png",
                 "isHorizontal": false
             }
         },
@@ -3065,7 +3065,7 @@
                 "name": "Gang Recruiter",
                 "type": "Character-Stock",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Gang%20Recruiter.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Gang%20Recruiter.png",
                 "isHorizontal": false
             }
         },
@@ -3087,7 +3087,7 @@
                 "name": "Hartman, Generous Merchant",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hartman%20Generous%20Merchant.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hartman%20Generous%20Merchant.png",
                 "isHorizontal": false
             }
         },
@@ -3109,7 +3109,7 @@
                 "name": "Haru Ronasee, Chosen by Melody",
                 "type": "Character-Major",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Haru%20Ronasee%20Chosen%20by%20Melody.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Haru%20Ronasee%20Chosen%20by%20Melody.png",
                 "isHorizontal": false
             }
         },
@@ -3131,7 +3131,7 @@
                 "name": "Razak's Goon",
                 "type": "Character-Stock",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Razaks%20Goon.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Razaks%20Goon.png",
                 "isHorizontal": false
             }
         },
@@ -3153,7 +3153,7 @@
                 "name": "Forest Recluse",
                 "type": "Character-Stock",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Forest%20Recluse.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Forest%20Recluse.png",
                 "isHorizontal": false
             }
         },
@@ -3175,7 +3175,7 @@
                 "name": "He who sits in the Dark, Travelling",
                 "type": "Character-Major",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/He%20who%20sits%20in%20the%20Dark%20Travelling.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/He%20who%20sits%20in%20the%20Dark%20Travelling.png",
                 "isHorizontal": false
             }
         },
@@ -3197,7 +3197,7 @@
                 "name": "Johnson, Tuck's Man",
                 "type": "Character-Minor",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Johnson%20Tucks%20Man.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Johnson%20Tucks%20Man.png",
                 "isHorizontal": false
             }
         },
@@ -3219,7 +3219,7 @@
                 "name": "Kili Vycke, Tailor",
                 "type": "Character-Major",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Kili%20Vycke%20Tailor.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Kili%20Vycke%20Tailor.png",
                 "isHorizontal": false
             }
         },
@@ -3241,7 +3241,7 @@
                 "name": "Lili Grittet, Huntress",
                 "type": "Character-Major",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lili%20Grittet%20Huntress.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lili%20Grittet%20Huntress.png",
                 "isHorizontal": false
             }
         },
@@ -3263,7 +3263,7 @@
                 "name": "Lordren Quill, Apprentice to Razak",
                 "type": "Character-Major",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lordren%20Quill%20Apprentice%20to%20Razak.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lordren%20Quill%20Apprentice%20to%20Razak.png",
                 "isHorizontal": false
             }
         },
@@ -3285,7 +3285,7 @@
                 "name": "Margie, Overworkered Caretaker",
                 "type": "Character-Stock",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Margie%20Overworkered%20Caretaker.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Margie%20Overworkered%20Caretaker.png",
                 "isHorizontal": false
             }
         },
@@ -3307,7 +3307,7 @@
                 "name": "Nara Matar, Baker",
                 "type": "Character-Major",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Nara%20Matar%20Baker.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Nara%20Matar%20Baker.png",
                 "isHorizontal": false
             }
         },
@@ -3329,7 +3329,7 @@
                 "name": "Nikanor Ronasee, The Postman",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Nikanor%20Ronasee%20The%20Postman.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Nikanor%20Ronasee%20The%20Postman.png",
                 "isHorizontal": false
             }
         },
@@ -3351,7 +3351,7 @@
                 "name": "Razak, Plans in Motion",
                 "type": "Character-Major",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Razak%20Plans%20in%20Motion.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Razak%20Plans%20in%20Motion.png",
                 "isHorizontal": false
             }
         },
@@ -3373,7 +3373,7 @@
                 "name": "Siltcarr Blacksmith",
                 "type": "Character-Stock",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Blacksmith.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Blacksmith.png",
                 "isHorizontal": false
             }
         },
@@ -3395,7 +3395,7 @@
                 "name": "Siltcarr Guards",
                 "type": "Character-Stock",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Guards.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Guards.png",
                 "isHorizontal": false
             }
         },
@@ -3417,7 +3417,7 @@
                 "name": "Siltcarr Merchant",
                 "type": "Character-Stock",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Merchant.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Merchant.png",
                 "isHorizontal": false
             }
         },
@@ -3439,7 +3439,7 @@
                 "name": "Tombat, Tuck's Newest Mate",
                 "type": "Character-Minor",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Tombat%20Tucks%20Newest%20Mate.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tombat%20Tucks%20Newest%20Mate.png",
                 "isHorizontal": false
             }
         },
@@ -3461,7 +3461,7 @@
                 "name": "Tulip Matar, Engaged",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Tulip%20Matar%20Engaged.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tulip%20Matar%20Engaged.png",
                 "isHorizontal": false
             }
         },
@@ -3483,7 +3483,7 @@
                 "name": "Autum Ronasee, Younger Brother",
                 "type": "Character-Minor",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Autum%20Ronasee%20Younger%20Brother.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Autum%20Ronasee%20Younger%20Brother.png",
                 "isHorizontal": false
             }
         },
@@ -3505,7 +3505,7 @@
                 "name": "Hired Help - Discord",
                 "type": "Character-Stock",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hired%20Help%20-%20Discord.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hired%20Help%20-%20Discord.png",
                 "isHorizontal": false
             }
         },
@@ -3527,7 +3527,7 @@
                 "name": "Hired Help - Harmony",
                 "type": "Character-Stock",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hired%20Help%20-%20Harmony.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hired%20Help%20-%20Harmony.png",
                 "isHorizontal": false
             }
         },
@@ -3549,7 +3549,7 @@
                 "name": "Meandering Wanderer",
                 "type": "Character-Stock",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Meandering%20Wanderer.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Meandering%20Wanderer.png",
                 "isHorizontal": false
             }
         },
@@ -3571,7 +3571,7 @@
                 "name": "Rabble of Discord",
                 "type": "Character-Stock",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Rabble%20of%20Discord.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Rabble%20of%20Discord.png",
                 "isHorizontal": false
             }
         },
@@ -3593,7 +3593,7 @@
                 "name": "Siltcarr Carpenter",
                 "type": "Character-Stock",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Carpenter.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Carpenter.png",
                 "isHorizontal": false
             }
         },
@@ -3615,7 +3615,7 @@
                 "name": "Drion, Wanderer",
                 "type": "Character-Major",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Drion%20Wanderer.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Drion%20Wanderer.png",
                 "isHorizontal": false
             }
         },
@@ -3637,7 +3637,7 @@
                 "name": "Florence, Determined Herbalist",
                 "type": "Character-Minor",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Florence%20Determined%20Herbalist.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Florence%20Determined%20Herbalist.png",
                 "isHorizontal": false
             }
         },
@@ -3659,7 +3659,7 @@
                 "name": "He who sits in the Dark, Bored",
                 "type": "Character-Major",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/He%20who%20sits%20in%20the%20Dark%20Bored.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/He%20who%20sits%20in%20the%20Dark%20Bored.png",
                 "isHorizontal": false
             }
         },
@@ -3681,7 +3681,7 @@
                 "name": "Hired Help - Chaos",
                 "type": "Character-Stock",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hired%20Help%20-%20Chaos.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hired%20Help%20-%20Chaos.png",
                 "isHorizontal": false
             }
         },
@@ -3703,7 +3703,7 @@
                 "name": "Hired Help - Monotone",
                 "type": "Character-Stock",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hired%20Help%20-%20Monotone.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hired%20Help%20-%20Monotone.png",
                 "isHorizontal": false
             }
         },
@@ -3725,7 +3725,7 @@
                 "name": "Hired Help - Order",
                 "type": "Character-Stock",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hired%20Help%20-%20Order.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hired%20Help%20-%20Order.png",
                 "isHorizontal": false
             }
         },
@@ -3747,7 +3747,7 @@
                 "name": "Kid Gangmate",
                 "type": "Character-Stock",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Kid%20Gangmate.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Kid%20Gangmate.png",
                 "isHorizontal": false
             }
         },
@@ -3769,7 +3769,7 @@
                 "name": "Isolde, Captain of the Watch",
                 "type": "Character-Minor",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Isolde%20Captain%20of%20the%20Watch.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Isolde%20Captain%20of%20the%20Watch.png",
                 "isHorizontal": false
             }
         },
@@ -3791,7 +3791,7 @@
                 "name": "Mallory, Voice of the Council",
                 "type": "Character-Minor",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Mallory%20Voice%20of%20the%20Council.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Mallory%20Voice%20of%20the%20Council.png",
                 "isHorizontal": false
             }
         },
@@ -3813,7 +3813,7 @@
                 "name": "Nasir, Town Crier",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Nasir%20Town%20Crier.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Nasir%20Town%20Crier.png",
                 "isHorizontal": false
             }
         },
@@ -3835,7 +3835,7 @@
                 "name": "Random Citizen",
                 "type": "Character-Minor",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Random%20Citizen.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Random%20Citizen.png",
                 "isHorizontal": false
             }
         },
@@ -3857,7 +3857,7 @@
                 "name": "Rebecca, Errend Runner",
                 "type": "Character-Minor",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Rebecca%20Errend%20Runner.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Rebecca%20Errend%20Runner.png",
                 "isHorizontal": false
             }
         },
@@ -3879,7 +3879,7 @@
                 "name": "Ricardo, Councilman",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Ricardo%20Councilman.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Ricardo%20Councilman.png",
                 "isHorizontal": false
             }
         },
@@ -3901,7 +3901,7 @@
                 "name": "Siltcarr Hunter",
                 "type": "Character-Stock",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Hunter.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Hunter.png",
                 "isHorizontal": false
             }
         },
@@ -3923,7 +3923,7 @@
                 "name": "Siltcarr Laborer",
                 "type": "Character-Stock",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Laborer.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Laborer.png",
                 "isHorizontal": false
             }
         },
@@ -3945,7 +3945,7 @@
                 "name": "Siltcarr Tanner",
                 "type": "Character-Stock",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Tanner.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Tanner.png",
                 "isHorizontal": false
             }
         },
@@ -3967,7 +3967,7 @@
                 "name": "Threshell, Fisherman",
                 "type": "Character-Minor",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Threshell%20Fisherman.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Threshell%20Fisherman.png",
                 "isHorizontal": false
             }
         },
@@ -3989,7 +3989,7 @@
                 "name": "Uther, Advance Scout",
                 "type": "Character-Minor",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Uther%20Advance%20Scout.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Uther%20Advance%20Scout.png",
                 "isHorizontal": false
             }
         },
@@ -4011,7 +4011,7 @@
                 "name": "Xavier, Neutral Citizen",
                 "type": "Character-Minor",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Xavier%20Neutral%20Citizen.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Xavier%20Neutral%20Citizen.png",
                 "isHorizontal": false
             }
         },
@@ -4033,7 +4033,7 @@
                 "name": "Yemmy, Shy Child",
                 "type": "Character-Minor",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Yemmy%20Shy%20Child.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Yemmy%20Shy%20Child.png",
                 "isHorizontal": false
             }
         },
@@ -4055,7 +4055,7 @@
                 "name": "Haru Ronasee, Seeking Purpose",
                 "type": "Character-Major",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Haru%20Ronasee%20Seeking%20Purpose.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Haru%20Ronasee%20Seeking%20Purpose.png",
                 "isHorizontal": false
             }
         },
@@ -4077,7 +4077,7 @@
                 "name": "Kili Vycke, Rogue",
                 "type": "Character-Major",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Kili%20Vycke%20Rogue.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Kili%20Vycke%20Rogue.png",
                 "isHorizontal": false
             }
         },
@@ -4099,7 +4099,7 @@
                 "name": "Lili Grittet, Markswoman",
                 "type": "Character-Major",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lili%20Grittet%20Markswoman.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lili%20Grittet%20Markswoman.png",
                 "isHorizontal": false
             }
         },
@@ -4121,7 +4121,7 @@
                 "name": "Nara Matar, Sparring Partner",
                 "type": "Character-Major",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Nara%20Matar%20Sparring%20Partner.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Nara%20Matar%20Sparring%20Partner.png",
                 "isHorizontal": false
             }
         },
@@ -4143,7 +4143,7 @@
                 "name": "Razak, Banished from the Dark",
                 "type": "Character-Major",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Razak%20Banished%20from%20the%20Dark.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Razak%20Banished%20from%20the%20Dark.png",
                 "isHorizontal": false
             }
         },
@@ -4165,7 +4165,7 @@
                 "name": "Siltcar Market Crowds",
                 "type": "Character-Stock",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcar%20Market%20Crowds.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcar%20Market%20Crowds.png",
                 "isHorizontal": false
             }
         },
@@ -4187,7 +4187,7 @@
                 "name": "Siltcarr Patrols",
                 "type": "Character-Stock",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Patrols.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Patrols.png",
                 "isHorizontal": false
             }
         },
@@ -4209,7 +4209,7 @@
                 "name": "Yenti Ronasee, Mute Tailor",
                 "type": "Character-Minor",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Yenti%20Ronasee%20Mute%20Tailor.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Yenti%20Ronasee%20Mute%20Tailor.png",
                 "isHorizontal": false
             }
         },
@@ -4231,7 +4231,7 @@
                 "name": "A Marriage Proposal",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/A%20Marriage%20Proposal.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Marriage%20Proposal.png",
                 "isHorizontal": false
             }
         },
@@ -4253,7 +4253,7 @@
                 "name": "Call its Name",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Call%20its%20Name.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Call%20its%20Name.png",
                 "isHorizontal": false
             }
         },
@@ -4275,7 +4275,7 @@
                 "name": "Daybreak",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Daybreak.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Daybreak.png",
                 "isHorizontal": false
             }
         },
@@ -4297,7 +4297,7 @@
                 "name": "Beginnings of a Long Journey",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Beginnings%20of%20a%20Long%20Journey.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Beginnings%20of%20a%20Long%20Journey.png",
                 "isHorizontal": false
             }
         },
@@ -4319,7 +4319,7 @@
                 "name": "Blood Maple Stand of Trees",
                 "type": "Setting",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Blood%20Maple%20Stand%20of%20Trees.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Blood%20Maple%20Stand%20of%20Trees.png",
                 "isHorizontal": false
             }
         },
@@ -4341,7 +4341,7 @@
                 "name": "Call the Council Early",
                 "type": "Plot",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Call%20the%20Council%20Early.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Call%20the%20Council%20Early.png",
                 "isHorizontal": false
             }
         },
@@ -4363,7 +4363,7 @@
                 "name": "Calling in a Favor",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Calling%20in%20a%20Favor.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Calling%20in%20a%20Favor.png",
                 "isHorizontal": false
             }
         },
@@ -4385,7 +4385,7 @@
                 "name": "Hope's Departure",
                 "type": "Instant",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hopes%20Departure.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hopes%20Departure.png",
                 "isHorizontal": false
             }
         },
@@ -4407,7 +4407,7 @@
                 "name": "Caught Flat-Footed",
                 "type": "Condition",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Caught%20Flat-Footed.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Caught%20Flat-Footed.png",
                 "isHorizontal": false
             }
         },
@@ -4429,7 +4429,7 @@
                 "name": "Isles of Discord",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Isles%20of%20Discord.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Isles%20of%20Discord.png",
                 "isHorizontal": false
             }
         },
@@ -4451,7 +4451,7 @@
                 "name": "Isles of Harmony",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Isles%20of%20Harmony.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Isles%20of%20Harmony.png",
                 "isHorizontal": false
             }
         },
@@ -4473,7 +4473,7 @@
                 "name": "City of Siltcarr",
                 "type": "Setting",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/City%20of%20Siltcarr.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/City%20of%20Siltcarr.png",
                 "isHorizontal": false
             }
         },
@@ -4495,7 +4495,7 @@
                 "name": "Concern's Wisdom",
                 "type": "Instant",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Concerns%20Wisdom.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Concerns%20Wisdom.png",
                 "isHorizontal": false
             }
         },
@@ -4517,7 +4517,7 @@
                 "name": "Money Talks",
                 "type": "Instant",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Money%20Talks.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Money%20Talks.png",
                 "isHorizontal": false
             }
         },
@@ -4539,7 +4539,7 @@
                 "name": "Morning Meal",
                 "type": "Instant",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Morning%20Meal.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Morning%20Meal.png",
                 "isHorizontal": false
             }
         },
@@ -4561,7 +4561,7 @@
                 "name": "Dealing with Troublemakers",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Dealing%20with%20Troublemakers.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Dealing%20with%20Troublemakers.png",
                 "isHorizontal": false
             }
         },
@@ -4583,7 +4583,7 @@
                 "name": "Elected into Higher Office",
                 "type": "Condition",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Elected%20into%20Higher%20Office.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Elected%20into%20Higher%20Office.png",
                 "isHorizontal": false
             }
         },
@@ -4605,7 +4605,7 @@
                 "name": "Family Secrets",
                 "type": "Plot",
                 "cost": "8.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Family%20Secrets.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Family%20Secrets.png",
                 "isHorizontal": false
             }
         },
@@ -4627,7 +4627,7 @@
                 "name": "Flash of Light",
                 "type": "Instant",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Flash%20of%20Light.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Flash%20of%20Light.png",
                 "isHorizontal": false
             }
         },
@@ -4649,7 +4649,7 @@
                 "name": "Forest of Beginnings",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Forest%20of%20Beginnings.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Forest%20of%20Beginnings.png",
                 "isHorizontal": false
             }
         },
@@ -4671,7 +4671,7 @@
                 "name": "Get Your News!",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Get%20Your%20News.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Get%20Your%20News.png",
                 "isHorizontal": false
             }
         },
@@ -4693,7 +4693,7 @@
                 "name": "Haru's Home",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Harus%20Home.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Harus%20Home.png",
                 "isHorizontal": false
             }
         },
@@ -4715,7 +4715,7 @@
                 "name": "Hidden Black Market",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hidden%20Black%20Market.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hidden%20Black%20Market.png",
                 "isHorizontal": false
             }
         },
@@ -4737,7 +4737,7 @@
                 "name": "Dead Tired",
                 "type": "Condition",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Dead%20Tired.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Dead%20Tired.png",
                 "isHorizontal": false
             }
         },
@@ -4759,7 +4759,7 @@
                 "name": "Poisoned",
                 "type": "Condition",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Poisoned.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Poisoned.png",
                 "isHorizontal": false
             }
         },
@@ -4781,7 +4781,7 @@
                 "name": "Gloat",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Gloat.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Gloat.png",
                 "isHorizontal": false
             }
         },
@@ -4803,7 +4803,7 @@
                 "name": "Remove the Refuse",
                 "type": "Instant",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Remove%20the%20Refuse.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Remove%20the%20Refuse.png",
                 "isHorizontal": false
             }
         },
@@ -4825,7 +4825,7 @@
                 "name": "Disrupt Their Senses",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Disrupt%20Their%20Senses.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Disrupt%20Their%20Senses.png",
                 "isHorizontal": false
             }
         },
@@ -4847,7 +4847,7 @@
                 "name": "Empty Vault",
                 "type": "Instant",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Empty%20Vault.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Empty%20Vault.png",
                 "isHorizontal": false
             }
         },
@@ -4869,7 +4869,7 @@
                 "name": "Assassination",
                 "type": "Plot",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Assassination.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Assassination.png",
                 "isHorizontal": false
             }
         },
@@ -4891,7 +4891,7 @@
                 "name": "The Darkness at Home",
                 "type": "Plot",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Darkness%20at%20Home.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Darkness%20at%20Home.png",
                 "isHorizontal": false
             }
         },
@@ -4913,7 +4913,7 @@
                 "name": "Siltcarrian Night",
                 "type": "Setting",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarrian%20Night.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarrian%20Night.png",
                 "isHorizontal": false
             }
         },
@@ -4935,7 +4935,7 @@
                 "name": "Chief Financier's Office",
                 "type": "Setting",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Chief%20Financiers%20Office.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Chief%20Financiers%20Office.png",
                 "isHorizontal": false
             }
         },
@@ -4957,7 +4957,7 @@
                 "name": "Jonathan's Pen",
                 "type": "Tool",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Jonathans%20Pen.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Jonathans%20Pen.png",
                 "isHorizontal": false
             }
         },
@@ -4979,7 +4979,7 @@
                 "name": "Protected",
                 "type": "Condition",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Protected.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Protected.png",
                 "isHorizontal": false
             }
         },
@@ -5001,7 +5001,7 @@
                 "name": "Trusted",
                 "type": "Condition",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Trusted.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Trusted.png",
                 "isHorizontal": false
             }
         },
@@ -5023,7 +5023,7 @@
                 "name": "Nara's Baked Bread",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Naras%20Baked%20Bread.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Naras%20Baked%20Bread.png",
                 "isHorizontal": false
             }
         },
@@ -5045,7 +5045,7 @@
                 "name": "Read a Soul's Melody",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Read%20a%20Souls%20Melody.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Read%20a%20Souls%20Melody.png",
                 "isHorizontal": false
             }
         },
@@ -5067,7 +5067,7 @@
                 "name": "Hero Training",
                 "type": "Plot",
                 "cost": "6.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hero%20Training.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hero%20Training.png",
                 "isHorizontal": false
             }
         },
@@ -5089,7 +5089,7 @@
                 "name": "Will you follow me?",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Will%20you%20follow%20me.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Will%20you%20follow%20me.png",
                 "isHorizontal": false
             }
         },
@@ -5111,7 +5111,7 @@
                 "name": "Use the Past",
                 "type": "Plot",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Use%20the%20Past.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Use%20the%20Past.png",
                 "isHorizontal": false
             }
         },
@@ -5133,7 +5133,7 @@
                 "name": "Return to the Redwood",
                 "type": "Setting",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Return%20to%20the%20Redwood.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Return%20to%20the%20Redwood.png",
                 "isHorizontal": false
             }
         },
@@ -5155,7 +5155,7 @@
                 "name": "Siltcarrian Afternoon",
                 "type": "Setting",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarrian%20Afternoon.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarrian%20Afternoon.png",
                 "isHorizontal": false
             }
         },
@@ -5177,7 +5177,7 @@
                 "name": "Hunter's Hut",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Hunters%20Hut.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Hunters%20Hut.png",
                 "isHorizontal": false
             }
         },
@@ -5199,7 +5199,7 @@
                 "name": "Isles of Chaos",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Isles%20of%20Chaos.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Isles%20of%20Chaos.png",
                 "isHorizontal": false
             }
         },
@@ -5221,7 +5221,7 @@
                 "name": "Isles of Order",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Isles%20of%20Order.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Isles%20of%20Order.png",
                 "isHorizontal": false
             }
         },
@@ -5243,7 +5243,7 @@
                 "name": "Johnson's Shivs",
                 "type": "Tool",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Johnsons%20Shivs.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Johnsons%20Shivs.png",
                 "isHorizontal": false
             }
         },
@@ -5265,7 +5265,7 @@
                 "name": "Kili's Pittrap",
                 "type": "Plot",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Kilis%20Pittrap.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Kilis%20Pittrap.png",
                 "isHorizontal": false
             }
         },
@@ -5287,7 +5287,7 @@
                 "name": "Killi & Lili's Home",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Killi%20&%20Lilis%20Home.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Killi%20&%20Lilis%20Home.png",
                 "isHorizontal": false
             }
         },
@@ -5309,7 +5309,7 @@
                 "name": "Learning from the Mute",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Learning%20from%20the%20Mute.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Learning%20from%20the%20Mute.png",
                 "isHorizontal": false
             }
         },
@@ -5331,7 +5331,7 @@
                 "name": "Lili's Bag of the Day",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lilis%20Bag%20of%20the%20Day.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lilis%20Bag%20of%20the%20Day.png",
                 "isHorizontal": false
             }
         },
@@ -5353,7 +5353,7 @@
                 "name": "Lost in Memories",
                 "type": "Condition",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lost%20in%20Memories.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lost%20in%20Memories.png",
                 "isHorizontal": false
             }
         },
@@ -5375,7 +5375,7 @@
                 "name": "Lost in the Crowd",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Lost%20in%20the%20Crowd.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Lost%20in%20the%20Crowd.png",
                 "isHorizontal": false
             }
         },
@@ -5397,7 +5397,7 @@
                 "name": "Market Street",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Market%20Street.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Market%20Street.png",
                 "isHorizontal": false
             }
         },
@@ -5419,7 +5419,7 @@
                 "name": "Martin's Home",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Martins%20Home.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Martins%20Home.png",
                 "isHorizontal": false
             }
         },
@@ -5441,7 +5441,7 @@
                 "name": "Morning Commute",
                 "type": "Instant",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Morning%20Commute.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Morning%20Commute.png",
                 "isHorizontal": false
             }
         },
@@ -5463,7 +5463,7 @@
                 "name": "Nara's Home",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Naras%20Home.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Naras%20Home.png",
                 "isHorizontal": false
             }
         },
@@ -5485,7 +5485,7 @@
                 "name": "No one will miss this!",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/No%20one%20will%20miss%20this.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/No%20one%20will%20miss%20this.png",
                 "isHorizontal": false
             }
         },
@@ -5507,7 +5507,7 @@
                 "name": "Peddle Your Wares",
                 "type": "Instant",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Peddle%20Your%20Wares.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Peddle%20Your%20Wares.png",
                 "isHorizontal": false
             }
         },
@@ -5529,7 +5529,7 @@
                 "name": "Pieces in Place",
                 "type": "Plot",
                 "cost": "7.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Pieces%20in%20Place.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Pieces%20in%20Place.png",
                 "isHorizontal": false
             }
         },
@@ -5551,7 +5551,7 @@
                 "name": "Postmaster's Stables",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Postmasters%20Stables.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Postmasters%20Stables.png",
                 "isHorizontal": false
             }
         },
@@ -5573,7 +5573,7 @@
                 "name": "Rising Loaf Marketing",
                 "type": "Tool",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Rising%20Loaf%20Marketing.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Rising%20Loaf%20Marketing.png",
                 "isHorizontal": false
             }
         },
@@ -5595,7 +5595,7 @@
                 "name": "Rules are made to be Broken",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Rules%20are%20made%20to%20be%20Broken.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Rules%20are%20made%20to%20be%20Broken.png",
                 "isHorizontal": false
             }
         },
@@ -5617,7 +5617,7 @@
                 "name": "Runebreak River",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Runebreak%20River.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Runebreak%20River.png",
                 "isHorizontal": false
             }
         },
@@ -5639,7 +5639,7 @@
                 "name": "Scatter!!",
                 "type": "Instant",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Scatter.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Scatter.png",
                 "isHorizontal": false
             }
         },
@@ -5661,7 +5661,7 @@
                 "name": "Shot to a Tree",
                 "type": "Condition",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Shot%20to%20a%20Tree.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Shot%20to%20a%20Tree.png",
                 "isHorizontal": false
             }
         },
@@ -5683,7 +5683,7 @@
                 "name": "Siltcarr Standard",
                 "type": "Tool",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarr%20Standard.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarr%20Standard.png",
                 "isHorizontal": false
             }
         },
@@ -5705,7 +5705,7 @@
                 "name": "Siltcarrian Evening",
                 "type": "Setting",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarrian%20Evening.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarrian%20Evening.png",
                 "isHorizontal": false
             }
         },
@@ -5727,7 +5727,7 @@
                 "name": "Siltcarrian Morning",
                 "type": "Setting",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarrian%20Morning.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarrian%20Morning.png",
                 "isHorizontal": false
             }
         },
@@ -5749,7 +5749,7 @@
                 "name": "Siltcarrian Noon",
                 "type": "Setting",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Siltcarrian%20Noon.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Siltcarrian%20Noon.png",
                 "isHorizontal": false
             }
         },
@@ -5771,7 +5771,7 @@
                 "name": "Stop, you violated the Law!",
                 "type": "Instant",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Stop%20you%20violated%20the%20Law.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Stop%20you%20violated%20the%20Law.png",
                 "isHorizontal": false
             }
         },
@@ -5793,7 +5793,7 @@
                 "name": "Surprise, Friend!",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Surprise%20Friend.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Surprise%20Friend.png",
                 "isHorizontal": false
             }
         },
@@ -5815,7 +5815,7 @@
                 "name": "The Beaucratic Process",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Beaucratic%20Process.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Beaucratic%20Process.png",
                 "isHorizontal": false
             }
         },
@@ -5837,7 +5837,7 @@
                 "name": "The Boss",
                 "type": "Condition",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Boss.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Boss.png",
                 "isHorizontal": false
             }
         },
@@ -5859,7 +5859,7 @@
                 "name": "The First Hunt",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20First%20Hunt.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20First%20Hunt.png",
                 "isHorizontal": false
             }
         },
@@ -5881,7 +5881,7 @@
                 "name": "The First Success",
                 "type": "Plot",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20First%20Success.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20First%20Success.png",
                 "isHorizontal": false
             }
         },
@@ -5903,7 +5903,7 @@
                 "name": "The Monotone Isles",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Monotone%20Isles.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Monotone%20Isles.png",
                 "isHorizontal": false
             }
         },
@@ -5925,7 +5925,7 @@
                 "name": "The Offcut Throne",
                 "type": "Setting",
                 "cost": "3.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Offcut%20Throne.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Offcut%20Throne.png",
                 "isHorizontal": false
             }
         },
@@ -5947,7 +5947,7 @@
                 "name": "The Road Onward",
                 "type": "Setting",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/The%20Road%20Onward.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/The%20Road%20Onward.png",
                 "isHorizontal": false
             }
         },
@@ -5969,7 +5969,7 @@
                 "name": "Travelling Cloak",
                 "type": "Tool",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Travelling%20Cloak.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Travelling%20Cloak.png",
                 "isHorizontal": false
             }
         },
@@ -5991,7 +5991,7 @@
                 "name": "Wake up, Soldier!",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Wake%20up%20Soldier.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Wake%20up%20Soldier.png",
                 "isHorizontal": false
             }
         },
@@ -6013,7 +6013,7 @@
                 "name": "Watchful",
                 "type": "Condition",
                 "cost": "2.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Watchful.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Watchful.png",
                 "isHorizontal": false
             }
         },
@@ -6035,7 +6035,7 @@
                 "name": "We're Sneaky like that",
                 "type": "Instant",
                 "cost": "4.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Were%20Sneaky%20like%20that.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Were%20Sneaky%20like%20that.png",
                 "isHorizontal": false
             }
         },
@@ -6057,7 +6057,7 @@
                 "name": "Wimsy's Observation",
                 "type": "Instant",
                 "cost": "5.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/Wimsys%20Observation.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Wimsys%20Observation.png",
                 "isHorizontal": false
             }
         },
@@ -6079,7 +6079,7 @@
                 "name": "You need Legs for that!",
                 "type": "Instant",
                 "cost": "1.0",
-                "image": "https://glassjoe-ols.github.io/TOME_master/master%20set/You%20need%20Legs%20for%20that.png",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/You%20need%20Legs%20for%20that.png",
                 "isHorizontal": false
             }
         },
