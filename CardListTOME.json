@@ -1,0 +1,6096 @@
+{
+    "2": {
+        "id": "2",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "...Or Does It?",
+                "type": "Plot",
+                "cost": "-",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/...Or%20Does%20It?.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "...Or Does It?",
+        "type": "Plot",
+        "cost": "-",
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "3": {
+        "id": "3",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "At the Ready",
+                "type": "Condition",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/At%20the%20Ready.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "At the Ready",
+        "type": "Condition",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "4": {
+        "id": "4",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Bag of Coin",
+                "type": "Tool",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Bag%20of%20Coin.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Bag of Coin",
+        "type": "Tool",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "5": {
+        "id": "5",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Bloodied",
+                "type": "Condition",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Bloodied.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Bloodied",
+        "type": "Condition",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "6": {
+        "id": "6",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Bruised",
+                "type": "Condition",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Bruised.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Bruised",
+        "type": "Condition",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "7": {
+        "id": "7",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Claiming the Mantle",
+                "type": "Plot",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Claiming%20the%20Mantle.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Claiming the Mantle",
+        "type": "Plot",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "8": {
+        "id": "8",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "All According to Plan",
+                "type": "Plot",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/All%20According%20to%20Plan.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "All According to Plan",
+        "type": "Plot",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "9": {
+        "id": "9",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Ambush",
+                "type": "Plot",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Ambush.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Ambush",
+        "type": "Plot",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Fallen",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "10": {
+        "id": "10",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "And so the Story Ends\u2026",
+                "type": "Plot",
+                "cost": "-",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/And%20so%20the%20Story%20Ends\u2026.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "And so the Story Ends\u2026",
+        "type": "Plot",
+        "cost": "-",
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "11": {
+        "id": "11",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Anticipating",
+                "type": "Condition",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Anticipating.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Anticipating",
+        "type": "Condition",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "12": {
+        "id": "12",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Anywhere but There",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Anywhere%20but%20There.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Anywhere but There",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "13": {
+        "id": "13",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Beneath the Red, Dawn",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Beneath%20the%20Red%20Dawn.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Beneath the Red, Dawn",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Forest",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "14": {
+        "id": "14",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Beneath the Red, Dusk",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Beneath%20the%20Red%20Dusk.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Beneath the Red, Dusk",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Forest",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "15": {
+        "id": "15",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Caiden Ronasee's Sword",
+                "type": "Legendary Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Caiden%20Ronasees%20Sword.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Caiden Ronasee's Sword",
+        "type": "Legendary Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "16": {
+        "id": "16",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Call the Council Late",
+                "type": "Plot",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Call%20the%20Council%20Late.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Call the Council Late",
+        "type": "Plot",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "17": {
+        "id": "17",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Calming Pressence",
+                "type": "Condition",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Calming%20Pressence.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Calming Pressence",
+        "type": "Condition",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "18": {
+        "id": "18",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Confidant's Patience",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Confidants%20Patience.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Confidant's Patience",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "19": {
+        "id": "19",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Council Chambers",
+                "type": "Setting",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Council%20Chambers.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Council Chambers",
+        "type": "Setting",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "20": {
+        "id": "20",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Council Courtroom",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Council%20Courtroom.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Council Courtroom",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "21": {
+        "id": "21",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Council Sigil Pin",
+                "type": "Legendary Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Council%20Sigil%20Pin.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Council Sigil Pin",
+        "type": "Legendary Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "22": {
+        "id": "22",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Packed Lunch, Made with Love",
+                "type": "Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Packed%20Lunch%20Made%20with%20Love.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Packed Lunch, Made with Love",
+        "type": "Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "23": {
+        "id": "23",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Daily Post",
+                "type": "Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Daily%20Post.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Daily Post",
+        "type": "Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "24": {
+        "id": "24",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Death of a Hero",
+                "type": "Plot",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Death%20of%20a%20Hero.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Death of a Hero",
+        "type": "Plot",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Fallen",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "25": {
+        "id": "25",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Destiny's Moment",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Destinys%20Moment.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Destiny's Moment",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "26": {
+        "id": "26",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Dirtied",
+                "type": "Condition",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Dirtied.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Dirtied",
+        "type": "Condition",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "27": {
+        "id": "27",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Display of Affection",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Display%20of%20Affection.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Display of Affection",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "28": {
+        "id": "28",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Fishing Pole",
+                "type": "Tool",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Fishing%20Pole.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Fishing Pole",
+        "type": "Tool",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "29": {
+        "id": "29",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Under Duress",
+                "type": "Condition",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Under%20Duress.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Under Duress",
+        "type": "Condition",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "30": {
+        "id": "30",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Grandfathers' Council Chambers",
+                "type": "Setting",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Grandfathers%20Council%20Chambers.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Grandfathers' Council Chambers",
+        "type": "Setting",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "All",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "31": {
+        "id": "31",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Guard's Uniform",
+                "type": "Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Guards%20Uniform.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Guard's Uniform",
+        "type": "Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "32": {
+        "id": "32",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "For the Offcut King!",
+                "type": "Instant",
+                "cost": "8.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/For%20the%20Offcut%20King!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "For the Offcut King!",
+        "type": "Instant",
+        "cost": 8.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "33": {
+        "id": "33",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Haru's Postbag",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Harus%20Postbag.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Haru's Postbag",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "34": {
+        "id": "34",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hoarse",
+                "type": "Condition",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hoarse.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hoarse",
+        "type": "Condition",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "35": {
+        "id": "35",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Insomniac",
+                "type": "Condition",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Insomniac.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Insomniac",
+        "type": "Condition",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "36": {
+        "id": "36",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hero's Grave",
+                "type": "Legendary Tool",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Heros%20Grave.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hero's Grave",
+        "type": "Legendary Tool",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "37": {
+        "id": "37",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Job Hunting",
+                "type": "Plot",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Job%20Hunting.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Job Hunting",
+        "type": "Plot",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "38": {
+        "id": "38",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hidden in Plain Sight",
+                "type": "Condition",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hidden%20in%20Plain%20Sight.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hidden in Plain Sight",
+        "type": "Condition",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "39": {
+        "id": "39",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hope's Renewal",
+                "type": "Instant",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hopes%20Renewal.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hope's Renewal",
+        "type": "Instant",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "40": {
+        "id": "40",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "I'm the Main Character Now!",
+                "type": "Instant",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Im%20the%20Main%20Character%20Now!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "I'm the Main Character Now!",
+        "type": "Instant",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "41": {
+        "id": "41",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "It cannot be!",
+                "type": "Plot",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/It%20cannot%20be!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "It cannot be!",
+        "type": "Plot",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "Guardian",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "42": {
+        "id": "42",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Kili's Makeshift Outfit",
+                "type": "Plot",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Kilis%20Makeshift%20Outfit.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Kili's Makeshift Outfit",
+        "type": "Plot",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "43": {
+        "id": "43",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Kili's Blades",
+                "type": "Legendary Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Kilis%20Blades.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Kili's Blades",
+        "type": "Legendary Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "44": {
+        "id": "44",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "King Adelbert's Orphanage",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/King%20Adelberts%20Orphanage.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "King Adelbert's Orphanage",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "45": {
+        "id": "45",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lili's Bow",
+                "type": "Legendary Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lilis%20Bow.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lili's Bow",
+        "type": "Legendary Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "46": {
+        "id": "46",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lordren's Crossbow",
+                "type": "Legendary Tool",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lordrens%20Crossbow.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lordren's Crossbow",
+        "type": "Legendary Tool",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Fallen",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "47": {
+        "id": "47",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Loyal to a Fault",
+                "type": "Condition",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Loyal%20to%20a%20Fault.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Loyal to a Fault",
+        "type": "Condition",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "48": {
+        "id": "48",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Melody",
+                "type": "Legendary Tool",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Melody.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Melody",
+        "type": "Legendary Tool",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Symphony",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "49": {
+        "id": "49",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Memory of Margeret Vycke's Love",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Memory%20of%20Margeret%20Vyckes%20Love.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Memory of Margeret Vycke's Love",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "50": {
+        "id": "50",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Mentor's Warning",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Mentors%20Warning.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Mentor's Warning",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Mentor",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "51": {
+        "id": "51",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Mortal Wound",
+                "type": "Condition",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Mortal%20Wound.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Mortal Wound",
+        "type": "Condition",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Fallen",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "52": {
+        "id": "52",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "My Safe Space at Home",
+                "type": "Setting",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/My%20Safe%20Space%20at%20Home.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "My Safe Space at Home",
+        "type": "Setting",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "53": {
+        "id": "53",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Nara's Hammer",
+                "type": "Legendary Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Naras%20Hammer.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Nara's Hammer",
+        "type": "Legendary Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "54": {
+        "id": "54",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The 13th's Weapon, Dawnseeker",
+                "type": "Legendary Tool",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%2013ths%20Weapon%20Dawnseeker.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The 13th's Weapon, Dawnseeker",
+        "type": "Legendary Tool",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "55": {
+        "id": "55",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The 12th's Weapon, Fate's Guide",
+                "type": "Legendary Tool",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%2012ths%20Weapon%20Fates%20Guide.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The 12th's Weapon, Fate's Guide",
+        "type": "Legendary Tool",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "56": {
+        "id": "56",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Blade from the Lowest Darkness",
+                "type": "Legendary Tool",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Blade%20from%20the%20Lowest%20Darkness.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Blade from the Lowest Darkness",
+        "type": "Legendary Tool",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Fallen",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "57": {
+        "id": "57",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Together with Friends",
+                "type": "Setting",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Together%20with%20Friends.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Together with Friends",
+        "type": "Setting",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "58": {
+        "id": "58",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Our Hideaway",
+                "type": "Setting",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Our%20Hideaway.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Our Hideaway",
+        "type": "Setting",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "59": {
+        "id": "59",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Past & Future",
+                "type": "Instant",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Past%20&%20Future.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Past & Future",
+        "type": "Instant",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "60": {
+        "id": "60",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Plans within Plans",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Plans%20within%20Plans.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Plans within Plans",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "61": {
+        "id": "61",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "On the Hunt",
+                "type": "Condition",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/On%20the%20Hunt.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "On the Hunt",
+        "type": "Condition",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "-",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "62": {
+        "id": "62",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Razak's Blade",
+                "type": "Legendary Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Razaks%20Blade.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Razak's Blade",
+        "type": "Legendary Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Fallen",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "63": {
+        "id": "63",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Reunion of the 12th's Party",
+                "type": "Instant",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Reunion%20of%20the%2012ths%20Party.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Reunion of the 12th's Party",
+        "type": "Instant",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Companion",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "64": {
+        "id": "64",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Rising Loaf, Bakery",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Rising%20Loaf%20Bakery.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Rising Loaf, Bakery",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "65": {
+        "id": "65",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Scorned",
+                "type": "Condition",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Scorned.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Scorned",
+        "type": "Condition",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Siltcarr",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "66": {
+        "id": "66",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Sealed Heroic Thrones",
+                "type": "Tool",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Sealed%20Heroic%20Thrones.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Sealed Heroic Thrones",
+        "type": "Tool",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "Hero",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "67": {
+        "id": "67",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Secret Exit",
+                "type": "Tool",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Secret%20Exit.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Secret Exit",
+        "type": "Tool",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "68": {
+        "id": "68",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Speaker of the Room",
+                "type": "Condition",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Speaker%20of%20the%20Room.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Speaker of the Room",
+        "type": "Condition",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "69": {
+        "id": "69",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tell Old Stories",
+                "type": "Instant",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Tell%20Old%20Stories.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tell Old Stories",
+        "type": "Instant",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "70": {
+        "id": "70",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tenzin Matar's Council Chambers",
+                "type": "Setting",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Tenzin%20Matars%20Council%20Chambers.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tenzin Matar's Council Chambers",
+        "type": "Setting",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "71": {
+        "id": "71",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The 12th's Heroic Throne",
+                "type": "Legendary Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%2012ths%20Heroic%20Throne.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The 12th's Heroic Throne",
+        "type": "Legendary Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "72": {
+        "id": "72",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The City is a Big Place",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20City%20is%20a%20Big%20Place.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The City is a Big Place",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "73": {
+        "id": "73",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Council is in Session",
+                "type": "Instant",
+                "cost": "1X",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Council%20is%20in%20Session.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Council is in Session",
+        "type": "Instant",
+        "cost": "1X",
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "74": {
+        "id": "74",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Darkened Hall",
+                "type": "Setting",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Darkened%20Hall.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Darkened Hall",
+        "type": "Setting",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "75": {
+        "id": "75",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Isles of Zellni",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Isles%20of%20Zellni.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Isles of Zellni",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "76": {
+        "id": "76",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Next Act",
+                "type": "Plot",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Next%20Act.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Next Act",
+        "type": "Plot",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "77": {
+        "id": "77",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Place Within",
+                "type": "Setting",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Place%20Within.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Place Within",
+        "type": "Setting",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "78": {
+        "id": "78",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Reaper is Close",
+                "type": "Instant",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Reaper%20is%20Close.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Reaper is Close",
+        "type": "Instant",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "79": {
+        "id": "79",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Time Dilation",
+                "type": "Plot",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Time%20Dilation.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Time Dilation",
+        "type": "Plot",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "80": {
+        "id": "80",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tuck's Crown",
+                "type": "Legendary Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Tucks%20Crown.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tuck's Crown",
+        "type": "Legendary Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "81": {
+        "id": "81",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tulip's Engagement Ring",
+                "type": "Legendary Tool",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Tulips%20Engagement%20Ring.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tulip's Engagement Ring",
+        "type": "Legendary Tool",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "82": {
+        "id": "82",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Unbidden",
+                "type": "Condition",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Unbidden.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Unbidden",
+        "type": "Condition",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "83": {
+        "id": "83",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Whispers of Wind, Tailor Shop",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Whispers%20of%20Wind%20Tailor%20Shop.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Whispers of Wind, Tailor Shop",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "84": {
+        "id": "84",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Wilcox Grittet's Council Chambers",
+                "type": "Setting",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Wilcox%20Grittets%20Council%20Chambers.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Wilcox Grittet's Council Chambers",
+        "type": "Setting",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "85": {
+        "id": "85",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Writing a Tale of their Own",
+                "type": "Condition",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Writing%20a%20Tale%20of%20their%20Own.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Writing a Tale of their Own",
+        "type": "Condition",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "-",
+        "DEF": "-"
+    },
+    "86": {
+        "id": "86",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Melody's Guardian",
+                "type": "Character-Minor",
+                "cost": "10.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Melodys%20Guardian.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Melody's Guardian",
+        "type": "Character-Minor",
+        "cost": 10.0,
+        "Tagwords": "",
+        "Class": "Symphony",
+        "Race": "",
+        "Job": null,
+        "ATK": 15.0,
+        "DEF": "X"
+    },
+    "87": {
+        "id": "87",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Caiden Ronasee, Grandfather",
+                "type": "Character-Major",
+                "cost": "8.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Caiden%20Ronasee%20Grandfather.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Caiden Ronasee, Grandfather",
+        "type": "Character-Major",
+        "cost": 8.0,
+        "Tagwords": "",
+        "Class": "Order/Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 8.0,
+        "DEF": 12.0
+    },
+    "88": {
+        "id": "88",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Cedric, Southern Messenger",
+                "type": "Character-Minor",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Cedric%20Southern%20Messenger.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Cedric, Southern Messenger",
+        "type": "Character-Minor",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 8.0,
+        "DEF": 5.0
+    },
+    "89": {
+        "id": "89",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tenzin Matar, Councilman",
+                "type": "Character-Major",
+                "cost": "8.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Tenzin%20Matar%20Councilman.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tenzin Matar, Councilman",
+        "type": "Character-Major",
+        "cost": 8.0,
+        "Tagwords": "",
+        "Class": "Order/Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 8.0,
+        "DEF": 12.0
+    },
+    "90": {
+        "id": "90",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Wilcox Grittet, Councilman",
+                "type": "Character-Major",
+                "cost": "8.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Wilcox%20Grittet%20Councilman.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Wilcox Grittet, Councilman",
+        "type": "Character-Major",
+        "cost": 8.0,
+        "Tagwords": "",
+        "Class": "Order/Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 8.0,
+        "DEF": 12.0
+    },
+    "91": {
+        "id": "91",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Unseen Guardians",
+                "type": "Character-Minor",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Unseen%20Guardians.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Unseen Guardians",
+        "type": "Character-Minor",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 7.0,
+        "DEF": 7.0
+    },
+    "92": {
+        "id": "92",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Adan, Challenging Hunter",
+                "type": "Character-Minor",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Adan%20Challenging%20Hunter.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Adan, Challenging Hunter",
+        "type": "Character-Minor",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 6.0
+    },
+    "93": {
+        "id": "93",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Kili Vycke, Member of the 13th Hero's Party",
+                "type": "Character-Major",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Kili%20Vycke%20Member%20of%20the%2013th%20Heros%20Party.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Kili Vycke, Member of the 13th Hero's Party",
+        "type": "Character-Major",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 9.0
+    },
+    "94": {
+        "id": "94",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lili Grittet, Member of the 13th Hero's Party",
+                "type": "Character-Major",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lili%20Grittet%20Member%20of%20the%2013th%20Heros%20Party.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lili Grittet, Member of the 13th Hero's Party",
+        "type": "Character-Major",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 9.0
+    },
+    "95": {
+        "id": "95",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Martin Ronasee, Elder Brother",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Martin%20Ronasee%20Elder%20Brother.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Martin Ronasee, Elder Brother",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 4.0
+    },
+    "96": {
+        "id": "96",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Haru Ronasee, The 13th Hero",
+                "type": "Character-Major",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Haru%20Ronasee%20The%2013th%20Hero.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Haru Ronasee, The 13th Hero",
+        "type": "Character-Major",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 9.0
+    },
+    "97": {
+        "id": "97",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Drion, Hero of the Past",
+                "type": "Character-Major",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Drion%20Hero%20of%20the%20Past.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Drion, Hero of the Past",
+        "type": "Character-Major",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 9.0
+    },
+    "98": {
+        "id": "98",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Razak, Seeker of Melody",
+                "type": "Character-Major",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Razak%20Seeker%20of%20Melody.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Razak, Seeker of Melody",
+        "type": "Character-Major",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 9.0
+    },
+    "99": {
+        "id": "99",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Nara Matar, Member of the 13th Hero's Party",
+                "type": "Character-Major",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Nara%20Matar%20Member%20of%20the%2013th%20Heros%20Party.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Nara Matar, Member of the 13th Hero's Party",
+        "type": "Character-Major",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 9.0
+    },
+    "100": {
+        "id": "100",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Sigismund, Council Guardian",
+                "type": "Character-Minor",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Sigismund%20Council%20Guardian.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Sigismund, Council Guardian",
+        "type": "Character-Minor",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 10.0
+    },
+    "101": {
+        "id": "101",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Council Members",
+                "type": "Character-Stock",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Council%20Members.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Council Members",
+        "type": "Character-Stock",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 6.0,
+        "DEF": 6.0
+    },
+    "102": {
+        "id": "102",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Gerozima, Appointed Leader of the Guard",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Gerozima%20Appointed%20Leader%20of%20the%20Guard.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Gerozima, Appointed Leader of the Guard",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 5.0,
+        "DEF": 3.0
+    },
+    "103": {
+        "id": "103",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Razak's Swordsman",
+                "type": "Character-Stock",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Razaks%20Swordsman.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Razak's Swordsman",
+        "type": "Character-Stock",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 5.0,
+        "DEF": 4.0
+    },
+    "104": {
+        "id": "104",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tuck, King of Kids",
+                "type": "Character-Minor",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Tuck%20King%20of%20Kids.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tuck, King of Kids",
+        "type": "Character-Minor",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 5.0,
+        "DEF": 4.0
+    },
+    "105": {
+        "id": "105",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Returning Messenger",
+                "type": "Character-Stock",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Returning%20Messenger.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Returning Messenger",
+        "type": "Character-Stock",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 4.0
+    },
+    "106": {
+        "id": "106",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Drion, Last Stand",
+                "type": "Character-Major",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Drion%20Last%20Stand.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Drion, Last Stand",
+        "type": "Character-Major",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 7.0
+    },
+    "107": {
+        "id": "107",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Gangmate with the Heart of a Child",
+                "type": "Character-Stock",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Gangmate%20with%20the%20Heart%20of%20a%20Child.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Gangmate with the Heart of a Child",
+        "type": "Character-Stock",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 3.0
+    },
+    "108": {
+        "id": "108",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Gregory, Night Watchman",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Gregory%20Night%20Watchman.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Gregory, Night Watchman",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 5.0
+    },
+    "109": {
+        "id": "109",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Haru Ronasee, Seeking Guidence",
+                "type": "Character-Major",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Haru%20Ronasee%20Seeking%20Guidence.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Haru Ronasee, Seeking Guidence",
+        "type": "Character-Major",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 7.0
+    },
+    "110": {
+        "id": "110",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hidden Market's Agent",
+                "type": "Character-Stock",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hidden%20Markets%20Agent.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hidden Market's Agent",
+        "type": "Character-Stock",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 3.0
+    },
+    "111": {
+        "id": "111",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Jonathan, Chief Market Financier",
+                "type": "Character-Minor",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Jonathan%20Chief%20Market%20Financier.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Jonathan, Chief Market Financier",
+        "type": "Character-Minor",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 7.0
+    },
+    "112": {
+        "id": "112",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Kili Vycke, Concered Friend",
+                "type": "Character-Major",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Kili%20Vycke%20Concered%20Friend.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Kili Vycke, Concered Friend",
+        "type": "Character-Major",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 7.0
+    },
+    "113": {
+        "id": "113",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lili Grittet, Reliable Friend",
+                "type": "Character-Major",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lili%20Grittet%20Reliable%20Friend.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lili Grittet, Reliable Friend",
+        "type": "Character-Major",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 7.0
+    },
+    "114": {
+        "id": "114",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Malcolm Grittet, Father of 2",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Malcolm%20Grittet%20Father%20of%202.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Malcolm Grittet, Father of 2",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 2.0
+    },
+    "115": {
+        "id": "115",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Nara Matar, Confidant",
+                "type": "Character-Major",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Nara%20Matar%20Confidant.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Nara Matar, Confidant",
+        "type": "Character-Major",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 7.0
+    },
+    "116": {
+        "id": "116",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Razak, Killer of the 12th",
+                "type": "Character-Major",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Razak%20Killer%20of%20the%2012th.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Razak, Killer of the 12th",
+        "type": "Character-Major",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 7.0
+    },
+    "117": {
+        "id": "117",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Vincent, Chief Market Enforcer",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Vincent%20Chief%20Market%20Enforcer.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Vincent, Chief Market Enforcer",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 3.0
+    },
+    "118": {
+        "id": "118",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Yowme, Tuck's Oldest Mate",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Yowme%20Tucks%20Oldest%20Mate.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Yowme, Tuck's Oldest Mate",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 4.0,
+        "DEF": 2.0
+    },
+    "119": {
+        "id": "119",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Bao Matar, Tormentor",
+                "type": "Character-Minor",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Bao%20Matar%20Tormentor.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Bao Matar, Tormentor",
+        "type": "Character-Minor",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 4.0
+    },
+    "120": {
+        "id": "120",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Council Chamber Guards",
+                "type": "Character-Stock",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Council%20Chamber%20Guards.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Council Chamber Guards",
+        "type": "Character-Stock",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 6.0
+    },
+    "121": {
+        "id": "121",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Donald, Friendly Guard",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Donald%20Friendly%20Guard.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Donald, Friendly Guard",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 3.0
+    },
+    "122": {
+        "id": "122",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Cora Grittet, Scorner",
+                "type": "Character-Minor",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Cora%20Grittet%20Scorner.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Cora Grittet, Scorner",
+        "type": "Character-Minor",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 5.0
+    },
+    "123": {
+        "id": "123",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Razak's Archer",
+                "type": "Character-Stock",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Razaks%20Archer.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Razak's Archer",
+        "type": "Character-Stock",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 4.0
+    },
+    "124": {
+        "id": "124",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Jin, Owner of the Rising Loaf",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Jin%20Owner%20of%20the%20Rising%20Loaf.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Jin, Owner of the Rising Loaf",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 2.0
+    },
+    "125": {
+        "id": "125",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Mistrel, Council Chambers Aide",
+                "type": "Character-Minor",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Mistrel%20Council%20Chambers%20Aide.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Mistrel, Council Chambers Aide",
+        "type": "Character-Minor",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 4.0
+    },
+    "126": {
+        "id": "126",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Raltem, Honest Businessman",
+                "type": "Character-Minor",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Raltem%20Honest%20Businessman.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Raltem, Honest Businessman",
+        "type": "Character-Minor",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 9.0
+    },
+    "127": {
+        "id": "127",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Roger, Siltcarr's Hunt Leader",
+                "type": "Character-Minor",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Roger%20Siltcarrs%20Hunt%20Leader.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Roger, Siltcarr's Hunt Leader",
+        "type": "Character-Minor",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 1.0
+    },
+    "128": {
+        "id": "128",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Shadowstalkers",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Shadowstalkers.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Shadowstalkers",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 1.0
+    },
+    "129": {
+        "id": "129",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Apothocary",
+                "type": "Character-Stock",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Apothocary.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Apothocary",
+        "type": "Character-Stock",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 6.0
+    },
+    "130": {
+        "id": "130",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Farmers",
+                "type": "Character-Stock",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Farmers.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Farmers",
+        "type": "Character-Stock",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 3.0
+    },
+    "131": {
+        "id": "131",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Twili Ronasee, Younger Sister",
+                "type": "Character-Minor",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Twili%20Ronasee%20Younger%20Sister.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Twili Ronasee, Younger Sister",
+        "type": "Character-Minor",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 1.0
+    },
+    "132": {
+        "id": "132",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Winston, Ronasee Steed",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Winston%20Ronasee%20Steed.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Winston, Ronasee Steed",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 4.0
+    },
+    "133": {
+        "id": "133",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Yeon Ronasee, Elder Sister",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Yeon%20Ronasee%20Elder%20Sister.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Yeon Ronasee, Elder Sister",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 3.0,
+        "DEF": 5.0
+    },
+    "134": {
+        "id": "134",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Black Market Guard",
+                "type": "Character-Stock",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Black%20Market%20Guard.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Black Market Guard",
+        "type": "Character-Stock",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 3.0
+    },
+    "135": {
+        "id": "135",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Cooerced Merchant",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Cooerced%20Merchant.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Cooerced Merchant",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 2.0
+    },
+    "136": {
+        "id": "136",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Cynthia, Peddler",
+                "type": "Character-Minor",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Cynthia%20Peddler.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Cynthia, Peddler",
+        "type": "Character-Minor",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 2.0
+    },
+    "137": {
+        "id": "137",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Bard",
+                "type": "Character-Stock",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Bard.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Bard",
+        "type": "Character-Stock",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 2.0
+    },
+    "138": {
+        "id": "138",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Douglas, Miller",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Douglas%20Miller.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Douglas, Miller",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 3.0
+    },
+    "139": {
+        "id": "139",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Drion, A Dying Hero",
+                "type": "Character-Major",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Drion%20A%20Dying%20Hero.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Drion, A Dying Hero",
+        "type": "Character-Major",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "140": {
+        "id": "140",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Those who Hide in the Dark",
+                "type": "Character-Minor",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Those%20who%20Hide%20in%20the%20Dark.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Those who Hide in the Dark",
+        "type": "Character-Minor",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 1.0
+    },
+    "141": {
+        "id": "141",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Gang Recruiter",
+                "type": "Character-Stock",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Gang%20Recruiter.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Gang Recruiter",
+        "type": "Character-Stock",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 3.0
+    },
+    "142": {
+        "id": "142",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hartman, Generous Merchant",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hartman%20Generous%20Merchant.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hartman, Generous Merchant",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "143": {
+        "id": "143",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Haru Ronasee, Chosen by Melody",
+                "type": "Character-Major",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Haru%20Ronasee%20Chosen%20by%20Melody.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Haru Ronasee, Chosen by Melody",
+        "type": "Character-Major",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "144": {
+        "id": "144",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Razak's Goon",
+                "type": "Character-Stock",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Razaks%20Goon.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Razak's Goon",
+        "type": "Character-Stock",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 2.0
+    },
+    "145": {
+        "id": "145",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Forest Recluse",
+                "type": "Character-Stock",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Forest%20Recluse.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Forest Recluse",
+        "type": "Character-Stock",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 3.0
+    },
+    "146": {
+        "id": "146",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "He who sits in the Dark, Travelling",
+                "type": "Character-Major",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/He%20who%20sits%20in%20the%20Dark%20Travelling.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "He who sits in the Dark, Travelling",
+        "type": "Character-Major",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "147": {
+        "id": "147",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Johnson, Tuck's Man",
+                "type": "Character-Minor",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Johnson%20Tucks%20Man.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Johnson, Tuck's Man",
+        "type": "Character-Minor",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 8.0
+    },
+    "148": {
+        "id": "148",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Kili Vycke, Tailor",
+                "type": "Character-Major",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Kili%20Vycke%20Tailor.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Kili Vycke, Tailor",
+        "type": "Character-Major",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "149": {
+        "id": "149",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lili Grittet, Huntress",
+                "type": "Character-Major",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lili%20Grittet%20Huntress.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lili Grittet, Huntress",
+        "type": "Character-Major",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "150": {
+        "id": "150",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lordren Quill, Apprentice to Razak",
+                "type": "Character-Major",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lordren%20Quill%20Apprentice%20to%20Razak.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lordren Quill, Apprentice to Razak",
+        "type": "Character-Major",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "151": {
+        "id": "151",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Margie, Overworkered Caretaker",
+                "type": "Character-Stock",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Margie%20Overworkered%20Caretaker.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Margie, Overworkered Caretaker",
+        "type": "Character-Stock",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 2.0
+    },
+    "152": {
+        "id": "152",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Nara Matar, Baker",
+                "type": "Character-Major",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Nara%20Matar%20Baker.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Nara Matar, Baker",
+        "type": "Character-Major",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "153": {
+        "id": "153",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Nikanor Ronasee, The Postman",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Nikanor%20Ronasee%20The%20Postman.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Nikanor Ronasee, The Postman",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "154": {
+        "id": "154",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Razak, Plans in Motion",
+                "type": "Character-Major",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Razak%20Plans%20in%20Motion.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Razak, Plans in Motion",
+        "type": "Character-Major",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 5.0
+    },
+    "155": {
+        "id": "155",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Blacksmith",
+                "type": "Character-Stock",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Blacksmith.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Blacksmith",
+        "type": "Character-Stock",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 2.0
+    },
+    "156": {
+        "id": "156",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Guards",
+                "type": "Character-Stock",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Guards.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Guards",
+        "type": "Character-Stock",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 2.0
+    },
+    "157": {
+        "id": "157",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Merchant",
+                "type": "Character-Stock",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Merchant.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Merchant",
+        "type": "Character-Stock",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 2.0
+    },
+    "158": {
+        "id": "158",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tombat, Tuck's Newest Mate",
+                "type": "Character-Minor",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Tombat%20Tucks%20Newest%20Mate.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tombat, Tuck's Newest Mate",
+        "type": "Character-Minor",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 3.0
+    },
+    "159": {
+        "id": "159",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tulip Matar, Engaged",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Tulip%20Matar%20Engaged.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tulip Matar, Engaged",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 2.0,
+        "DEF": 4.0
+    },
+    "160": {
+        "id": "160",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Autum Ronasee, Younger Brother",
+                "type": "Character-Minor",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Autum%20Ronasee%20Younger%20Brother.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Autum Ronasee, Younger Brother",
+        "type": "Character-Minor",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "161": {
+        "id": "161",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hired Help - Discord",
+                "type": "Character-Stock",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hired%20Help%20-%20Discord.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hired Help - Discord",
+        "type": "Character-Stock",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "162": {
+        "id": "162",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hired Help - Harmony",
+                "type": "Character-Stock",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hired%20Help%20-%20Harmony.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hired Help - Harmony",
+        "type": "Character-Stock",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "163": {
+        "id": "163",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Meandering Wanderer",
+                "type": "Character-Stock",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Meandering%20Wanderer.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Meandering Wanderer",
+        "type": "Character-Stock",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 2.0
+    },
+    "164": {
+        "id": "164",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Rabble of Discord",
+                "type": "Character-Stock",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Rabble%20of%20Discord.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Rabble of Discord",
+        "type": "Character-Stock",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 3.0
+    },
+    "165": {
+        "id": "165",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Carpenter",
+                "type": "Character-Stock",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Carpenter.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Carpenter",
+        "type": "Character-Stock",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 2.0
+    },
+    "166": {
+        "id": "166",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Drion, Wanderer",
+                "type": "Character-Major",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Drion%20Wanderer.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Drion, Wanderer",
+        "type": "Character-Major",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 3.0
+    },
+    "167": {
+        "id": "167",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Florence, Determined Herbalist",
+                "type": "Character-Minor",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Florence%20Determined%20Herbalist.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Florence, Determined Herbalist",
+        "type": "Character-Minor",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 3.0
+    },
+    "168": {
+        "id": "168",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "He who sits in the Dark, Bored",
+                "type": "Character-Major",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/He%20who%20sits%20in%20the%20Dark%20Bored.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "He who sits in the Dark, Bored",
+        "type": "Character-Major",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 5.0
+    },
+    "169": {
+        "id": "169",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hired Help - Chaos",
+                "type": "Character-Stock",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hired%20Help%20-%20Chaos.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hired Help - Chaos",
+        "type": "Character-Stock",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "170": {
+        "id": "170",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hired Help - Monotone",
+                "type": "Character-Stock",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hired%20Help%20-%20Monotone.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hired Help - Monotone",
+        "type": "Character-Stock",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "171": {
+        "id": "171",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hired Help - Order",
+                "type": "Character-Stock",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hired%20Help%20-%20Order.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hired Help - Order",
+        "type": "Character-Stock",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "172": {
+        "id": "172",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Kid Gangmate",
+                "type": "Character-Stock",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Kid%20Gangmate.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Kid Gangmate",
+        "type": "Character-Stock",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "173": {
+        "id": "173",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Isolde, Captain of the Watch",
+                "type": "Character-Minor",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Isolde%20Captain%20of%20the%20Watch.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Isolde, Captain of the Watch",
+        "type": "Character-Minor",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 2.0
+    },
+    "174": {
+        "id": "174",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Mallory, Voice of the Council",
+                "type": "Character-Minor",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Mallory%20Voice%20of%20the%20Council.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Mallory, Voice of the Council",
+        "type": "Character-Minor",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 2.0
+    },
+    "175": {
+        "id": "175",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Nasir, Town Crier",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Nasir%20Town%20Crier.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Nasir, Town Crier",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 2.0
+    },
+    "176": {
+        "id": "176",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Random Citizen",
+                "type": "Character-Minor",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Random%20Citizen.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Random Citizen",
+        "type": "Character-Minor",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "177": {
+        "id": "177",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Rebecca, Errend Runner",
+                "type": "Character-Minor",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Rebecca%20Errend%20Runner.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Rebecca, Errend Runner",
+        "type": "Character-Minor",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 2.0
+    },
+    "178": {
+        "id": "178",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Ricardo, Councilman",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Ricardo%20Councilman.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Ricardo, Councilman",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 6.0
+    },
+    "179": {
+        "id": "179",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Hunter",
+                "type": "Character-Stock",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Hunter.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Hunter",
+        "type": "Character-Stock",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 2.0
+    },
+    "180": {
+        "id": "180",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Laborer",
+                "type": "Character-Stock",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Laborer.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Laborer",
+        "type": "Character-Stock",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "181": {
+        "id": "181",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Tanner",
+                "type": "Character-Stock",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Tanner.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Tanner",
+        "type": "Character-Stock",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "182": {
+        "id": "182",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Threshell, Fisherman",
+                "type": "Character-Minor",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Threshell%20Fisherman.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Threshell, Fisherman",
+        "type": "Character-Minor",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 2.0
+    },
+    "183": {
+        "id": "183",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Uther, Advance Scout",
+                "type": "Character-Minor",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Uther%20Advance%20Scout.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Uther, Advance Scout",
+        "type": "Character-Minor",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 5.0
+    },
+    "184": {
+        "id": "184",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Xavier, Neutral Citizen",
+                "type": "Character-Minor",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Xavier%20Neutral%20Citizen.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Xavier, Neutral Citizen",
+        "type": "Character-Minor",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 2.0
+    },
+    "185": {
+        "id": "185",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Yemmy, Shy Child",
+                "type": "Character-Minor",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Yemmy%20Shy%20Child.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Yemmy, Shy Child",
+        "type": "Character-Minor",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 1.0,
+        "DEF": 1.0
+    },
+    "186": {
+        "id": "186",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Haru Ronasee, Seeking Purpose",
+                "type": "Character-Major",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Haru%20Ronasee%20Seeking%20Purpose.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Haru Ronasee, Seeking Purpose",
+        "type": "Character-Major",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 0.0,
+        "DEF": 2.0
+    },
+    "187": {
+        "id": "187",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Kili Vycke, Rogue",
+                "type": "Character-Major",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Kili%20Vycke%20Rogue.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Kili Vycke, Rogue",
+        "type": "Character-Major",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 0.0,
+        "DEF": 2.0
+    },
+    "188": {
+        "id": "188",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lili Grittet, Markswoman",
+                "type": "Character-Major",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lili%20Grittet%20Markswoman.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lili Grittet, Markswoman",
+        "type": "Character-Major",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 0.0,
+        "DEF": 2.0
+    },
+    "189": {
+        "id": "189",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Nara Matar, Sparring Partner",
+                "type": "Character-Major",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Nara%20Matar%20Sparring%20Partner.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Nara Matar, Sparring Partner",
+        "type": "Character-Major",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": 0.0,
+        "DEF": 3.0
+    },
+    "190": {
+        "id": "190",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Razak, Banished from the Dark",
+                "type": "Character-Major",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Razak%20Banished%20from%20the%20Dark.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Razak, Banished from the Dark",
+        "type": "Character-Major",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": 0.0,
+        "DEF": 2.0
+    },
+    "191": {
+        "id": "191",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcar Market Crowds",
+                "type": "Character-Stock",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcar%20Market%20Crowds.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcar Market Crowds",
+        "type": "Character-Stock",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": 0.0,
+        "DEF": 4.0
+    },
+    "192": {
+        "id": "192",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Patrols",
+                "type": "Character-Stock",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Patrols.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Patrols",
+        "type": "Character-Stock",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": 0.0,
+        "DEF": 6.0
+    },
+    "193": {
+        "id": "193",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Yenti Ronasee, Mute Tailor",
+                "type": "Character-Minor",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Yenti%20Ronasee%20Mute%20Tailor.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Yenti Ronasee, Mute Tailor",
+        "type": "Character-Minor",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": 0.0,
+        "DEF": 5.0
+    },
+    "194": {
+        "id": "194",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Marriage Proposal",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/A%20Marriage%20Proposal.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Marriage Proposal",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "195": {
+        "id": "195",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Call its Name",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Call%20its%20Name.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Call its Name",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "196": {
+        "id": "196",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Daybreak",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Daybreak.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Daybreak",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "197": {
+        "id": "197",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Beginnings of a Long Journey",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Beginnings%20of%20a%20Long%20Journey.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Beginnings of a Long Journey",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "198": {
+        "id": "198",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Blood Maple Stand of Trees",
+                "type": "Setting",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Blood%20Maple%20Stand%20of%20Trees.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Blood Maple Stand of Trees",
+        "type": "Setting",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "199": {
+        "id": "199",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Call the Council Early",
+                "type": "Plot",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Call%20the%20Council%20Early.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Call the Council Early",
+        "type": "Plot",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "200": {
+        "id": "200",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Calling in a Favor",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Calling%20in%20a%20Favor.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Calling in a Favor",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "201": {
+        "id": "201",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hope's Departure",
+                "type": "Instant",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hopes%20Departure.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hope's Departure",
+        "type": "Instant",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "202": {
+        "id": "202",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Caught Flat-Footed",
+                "type": "Condition",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Caught%20Flat-Footed.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Caught Flat-Footed",
+        "type": "Condition",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "203": {
+        "id": "203",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Isles of Discord",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Isles%20of%20Discord.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Isles of Discord",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "204": {
+        "id": "204",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Isles of Harmony",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Isles%20of%20Harmony.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Isles of Harmony",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "205": {
+        "id": "205",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "City of Siltcarr",
+                "type": "Setting",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/City%20of%20Siltcarr.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "City of Siltcarr",
+        "type": "Setting",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "206": {
+        "id": "206",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Concern's Wisdom",
+                "type": "Instant",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Concerns%20Wisdom.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Concern's Wisdom",
+        "type": "Instant",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "207": {
+        "id": "207",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Money Talks",
+                "type": "Instant",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Money%20Talks.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Money Talks",
+        "type": "Instant",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "208": {
+        "id": "208",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Morning Meal",
+                "type": "Instant",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Morning%20Meal.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Morning Meal",
+        "type": "Instant",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "209": {
+        "id": "209",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Dealing with Troublemakers",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Dealing%20with%20Troublemakers.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Dealing with Troublemakers",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "210": {
+        "id": "210",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Elected into Higher Office",
+                "type": "Condition",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Elected%20into%20Higher%20Office.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Elected into Higher Office",
+        "type": "Condition",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "211": {
+        "id": "211",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Family Secrets",
+                "type": "Plot",
+                "cost": "8.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Family%20Secrets.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Family Secrets",
+        "type": "Plot",
+        "cost": 8.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "212": {
+        "id": "212",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Flash of Light",
+                "type": "Instant",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Flash%20of%20Light.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Flash of Light",
+        "type": "Instant",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "213": {
+        "id": "213",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Forest of Beginnings",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Forest%20of%20Beginnings.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Forest of Beginnings",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "214": {
+        "id": "214",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Get Your News!",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Get%20Your%20News!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Get Your News!",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "215": {
+        "id": "215",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Haru's Home",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Harus%20Home.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Haru's Home",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "216": {
+        "id": "216",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hidden Black Market",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hidden%20Black%20Market.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hidden Black Market",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "217": {
+        "id": "217",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Dead Tired",
+                "type": "Condition",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Dead%20Tired.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Dead Tired",
+        "type": "Condition",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "218": {
+        "id": "218",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Poisoned",
+                "type": "Condition",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Poisoned.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Poisoned",
+        "type": "Condition",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "219": {
+        "id": "219",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Gloat",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Gloat.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Gloat",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "220": {
+        "id": "220",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Remove the Refuse",
+                "type": "Instant",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Remove%20the%20Refuse.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Remove the Refuse",
+        "type": "Instant",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "221": {
+        "id": "221",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Disrupt Their Senses",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Disrupt%20Their%20Senses.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Disrupt Their Senses",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "222": {
+        "id": "222",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Empty Vault",
+                "type": "Instant",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Empty%20Vault.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Empty Vault",
+        "type": "Instant",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "223": {
+        "id": "223",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Assassination",
+                "type": "Plot",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Assassination.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Assassination",
+        "type": "Plot",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "224": {
+        "id": "224",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Darkness at Home",
+                "type": "Plot",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Darkness%20at%20Home.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Darkness at Home",
+        "type": "Plot",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "225": {
+        "id": "225",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarrian Night",
+                "type": "Setting",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarrian%20Night.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarrian Night",
+        "type": "Setting",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "226": {
+        "id": "226",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Chief Financier's Office",
+                "type": "Setting",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Chief%20Financiers%20Office.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Chief Financier's Office",
+        "type": "Setting",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "227": {
+        "id": "227",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Jonathan's Pen",
+                "type": "Tool",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Jonathans%20Pen.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Jonathan's Pen",
+        "type": "Tool",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "228": {
+        "id": "228",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Protected",
+                "type": "Condition",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Protected.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Protected",
+        "type": "Condition",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "229": {
+        "id": "229",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Trusted",
+                "type": "Condition",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Trusted.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Trusted",
+        "type": "Condition",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "230": {
+        "id": "230",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Nara's Baked Bread",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Naras%20Baked%20Bread.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Nara's Baked Bread",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "231": {
+        "id": "231",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Read a Soul's Melody",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Read%20a%20Souls%20Melody.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Read a Soul's Melody",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "232": {
+        "id": "232",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hero Training",
+                "type": "Plot",
+                "cost": "6.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hero%20Training.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hero Training",
+        "type": "Plot",
+        "cost": 6.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "233": {
+        "id": "233",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Will you follow me?",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Will%20you%20follow%20me?.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Will you follow me?",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "234": {
+        "id": "234",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Use the Past",
+                "type": "Plot",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Use%20the%20Past.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Use the Past",
+        "type": "Plot",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "235": {
+        "id": "235",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Return to the Redwood",
+                "type": "Setting",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Return%20to%20the%20Redwood.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Return to the Redwood",
+        "type": "Setting",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "236": {
+        "id": "236",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarrian Afternoon",
+                "type": "Setting",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarrian%20Afternoon.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarrian Afternoon",
+        "type": "Setting",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "237": {
+        "id": "237",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Hunter's Hut",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Hunters%20Hut.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Hunter's Hut",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "238": {
+        "id": "238",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Isles of Chaos",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Isles%20of%20Chaos.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Isles of Chaos",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "239": {
+        "id": "239",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Isles of Order",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Isles%20of%20Order.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Isles of Order",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "240": {
+        "id": "240",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Johnson's Shivs",
+                "type": "Tool",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Johnsons%20Shivs.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Johnson's Shivs",
+        "type": "Tool",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "241": {
+        "id": "241",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Kili's Pittrap",
+                "type": "Plot",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Kilis%20Pittrap.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Kili's Pittrap",
+        "type": "Plot",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "242": {
+        "id": "242",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Killi & Lili's Home",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Killi%20&%20Lilis%20Home.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Killi & Lili's Home",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "243": {
+        "id": "243",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Learning from the Mute",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Learning%20from%20the%20Mute.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Learning from the Mute",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "244": {
+        "id": "244",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lili's Bag of the Day",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lilis%20Bag%20of%20the%20Day.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lili's Bag of the Day",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "245": {
+        "id": "245",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lost in Memories",
+                "type": "Condition",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lost%20in%20Memories.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lost in Memories",
+        "type": "Condition",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "246": {
+        "id": "246",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Lost in the Crowd",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Lost%20in%20the%20Crowd.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Lost in the Crowd",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "247": {
+        "id": "247",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Market Street",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Market%20Street.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Market Street",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "248": {
+        "id": "248",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Martin's Home",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Martins%20Home.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Martin's Home",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "249": {
+        "id": "249",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Morning Commute",
+                "type": "Instant",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Morning%20Commute.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Morning Commute",
+        "type": "Instant",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "250": {
+        "id": "250",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Nara's Home",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Naras%20Home.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Nara's Home",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "251": {
+        "id": "251",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "No one will miss this!",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/No%20one%20will%20miss%20this!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "No one will miss this!",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "252": {
+        "id": "252",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Peddle Your Wares",
+                "type": "Instant",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Peddle%20Your%20Wares.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Peddle Your Wares",
+        "type": "Instant",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "253": {
+        "id": "253",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Pieces in Place",
+                "type": "Plot",
+                "cost": "7.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Pieces%20in%20Place.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Pieces in Place",
+        "type": "Plot",
+        "cost": 7.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "254": {
+        "id": "254",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Postmaster's Stables",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Postmasters%20Stables.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Postmaster's Stables",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "255": {
+        "id": "255",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Rising Loaf Marketing",
+                "type": "Tool",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Rising%20Loaf%20Marketing.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Rising Loaf Marketing",
+        "type": "Tool",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "256": {
+        "id": "256",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Rules are made to be Broken",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Rules%20are%20made%20to%20be%20Broken.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Rules are made to be Broken",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "257": {
+        "id": "257",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Runebreak River",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Runebreak%20River.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Runebreak River",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "258": {
+        "id": "258",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Scatter!!",
+                "type": "Instant",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Scatter!!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Scatter!!",
+        "type": "Instant",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "259": {
+        "id": "259",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Shot to a Tree",
+                "type": "Condition",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Shot%20to%20a%20Tree.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Shot to a Tree",
+        "type": "Condition",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "260": {
+        "id": "260",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarr Standard",
+                "type": "Tool",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarr%20Standard.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarr Standard",
+        "type": "Tool",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "261": {
+        "id": "261",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarrian Evening",
+                "type": "Setting",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarrian%20Evening.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarrian Evening",
+        "type": "Setting",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "262": {
+        "id": "262",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarrian Morning",
+                "type": "Setting",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarrian%20Morning.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarrian Morning",
+        "type": "Setting",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "263": {
+        "id": "263",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Siltcarrian Noon",
+                "type": "Setting",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Siltcarrian%20Noon.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Siltcarrian Noon",
+        "type": "Setting",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "264": {
+        "id": "264",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Stop, you violated the Law!",
+                "type": "Instant",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Stop%20you%20violated%20the%20Law!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Stop, you violated the Law!",
+        "type": "Instant",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "265": {
+        "id": "265",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Surprise, Friend!",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Surprise%20Friend!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Surprise, Friend!",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "266": {
+        "id": "266",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Beaucratic Process",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Beaucratic%20Process.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Beaucratic Process",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "267": {
+        "id": "267",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Boss",
+                "type": "Condition",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Boss.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Boss",
+        "type": "Condition",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "268": {
+        "id": "268",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The First Hunt",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20First%20Hunt.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The First Hunt",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "269": {
+        "id": "269",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The First Success",
+                "type": "Plot",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20First%20Success.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The First Success",
+        "type": "Plot",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "270": {
+        "id": "270",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Monotone Isles",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Monotone%20Isles.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Monotone Isles",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "271": {
+        "id": "271",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Offcut Throne",
+                "type": "Setting",
+                "cost": "3.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Offcut%20Throne.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Offcut Throne",
+        "type": "Setting",
+        "cost": 3.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "272": {
+        "id": "272",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "The Road Onward",
+                "type": "Setting",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/The%20Road%20Onward.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "The Road Onward",
+        "type": "Setting",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "273": {
+        "id": "273",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Travelling Cloak",
+                "type": "Tool",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Travelling%20Cloak.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Travelling Cloak",
+        "type": "Tool",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "274": {
+        "id": "274",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Wake up, Soldier!",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Wake%20up%20Soldier!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Wake up, Soldier!",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "275": {
+        "id": "275",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Watchful",
+                "type": "Condition",
+                "cost": "2.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Watchful.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Watchful",
+        "type": "Condition",
+        "cost": 2.0,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "276": {
+        "id": "276",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "We're Sneaky like that",
+                "type": "Instant",
+                "cost": "4.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Were%20Sneaky%20like%20that.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "We're Sneaky like that",
+        "type": "Instant",
+        "cost": 4.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "277": {
+        "id": "277",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Wimsy's Observation",
+                "type": "Instant",
+                "cost": "5.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/Wimsys%20Observation.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Wimsy's Observation",
+        "type": "Instant",
+        "cost": 5.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "278": {
+        "id": "278",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "You need Legs for that!",
+                "type": "Instant",
+                "cost": "1.0",
+                "image": "https://glassjoe-ols.github.io/TOME_master/Master%20Set/You%20need%20Legs%20for%20that!.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "You need Legs for that!",
+        "type": "Instant",
+        "cost": 1.0,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    }
+}
