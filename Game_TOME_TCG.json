@@ -226,7 +226,7 @@
   },
   "customHelp": "hi",
   "cards": {
-    "dataUrl": "https://glassjoe-ols.github.io/TOME_master/CardList.json",
+    "dataUrl": "https://glassjoe-ols.github.io/TOME_Master/CardListTOME.json",
     "cardBack": "https://glassjoe-ols.github.io/nedeth_master/cardback.jpg"
   }
 }
