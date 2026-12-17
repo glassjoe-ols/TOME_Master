@@ -1,232 +1,157 @@
 {
-  "name": "TOME_TCG",
-  "deckBuilding": {
-    "formats": [
-      {
-        "title": "The Only One",
-        "gameplay": "Classic",
-        "compatibility": "Wanderer",
-        "customCategories": []
-      }
-    ],
-    "mainFilters": [
-      "Type",
-      "Resonance",
-      "Race",
-      "Rarity"
-    ],
-    "costCurveIgnoredTypes": [
-      "Tale"
-    ]
-  },
-  "gameplay": {
-    "Classic": {
-      "mulligan": {
-        "info": "Draw 5 cards then put any of those cards on bottom. Once satisfied, shuffle and draw back up to 5 (click those cards).",
-        "startingHandSize": 5,
-        "putSelectionAtBottom": true
-      },
-      "newTurn": {
-        "drawOnStart": false,
-        "sharedTurn": false,
-        "drawPerTurn": 1
-      },
-      "countersStartingValues": [
-        0,
-        0
-      ],
-      "sections": {
-        "layout": {
-          "direction": "column",
-          "content": [
+    "name": "TOME_TCG",
+    "deckBuilding": {
+        "mainFilters": [
+            "type",
+            "cost",
+            "class"
+        ],
+        "formats": [
             {
-              "direction": "row",
-              "content": [
-                {
-                  "section": "Main_Character",
-                  "style": {
-                    "width": "15vh"
-                  }
-                },
-                {
-                  "section": "Second_Character",
-                  "style": {
-                    "width": "15vh"
-                  }
-                },
-                {
-                  "section": "Third_Character",
-                  "style": {
-                    "width": "15vh"
-                  }
-                },
-                {
-                  "section": "Field"
-                }
-              ]
-            },
-            {
-              "direction": "row",
-              "content": [
-                {
-                  "section": "Resource",
-                  "style": {
-                    "width": "10vh"
-                  }
-                },
-                {
-                  "section": "Tales"
-                },
-                {
-                  "section": "Plot"
-                }
-              ]
+                "title": "Standard",
+                "gameplay": "Standard",
+                "gameModes": []
             }
-          ]
-        },
-        "autoPlayFromHand": {
-          "Card": "Field",
-          "Tale": "Tales",
-          "Condition": "Stack",
-          "Tool": "Stack",
-          "Setting": "Stack",
-          "Plot": "Plot",
-          "Legendary Tool": "Stack",
-          "Instant": "Stack",
-          "Character-Stock": "Stack",
-          "Character-Major": "Stack",
-          "Character-Minor": "Stack"
-        },
-        "autoPlayFromStack": {
-          "Card": "Discard",
-          "Tale": "Tales",
-          "Condition": "Field",
-          "Tool": "Field",
-          "Setting": "Field",
-          "Plot": "Plot",
-          "Legendary Tool": "Field",
-          "Instant": "Discard",
-          "Character-Stock": "Field",
-          "Character-Major": "Field",
-          "Character-Minor": "Field"
-        },
-        "sectionsDict": {
-          "Field": {
-            "title": "Field",
-            "isHidden": "no",
-            "height": 20,
-            "alignment": "CENTER",
-            "isHorizontalAllowed": true,
-            "noAutoPayTo": false,
-            "displayedTitle": "",
-            "noQuickActions": false,
-            "enterTapped": false,
-            "enterSpun": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false
-          },
-          "Plot": {
-            "title": "Other",
-            "isHidden": "opponent-only",
-            "height": 13,
-            "alignment": "END",
-            "isHorizontalAllowed": true,
-            "noAutoPayTo": false,
-            "displayedTitle": "",
-            "noQuickActions": false,
-            "enterTapped": false,
-            "enterSpun": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false
-          },
-          "Tales": {
-            "title": "Mana",
-            "isHidden": "no",
-            "height": 13,
-            "alignment": "START",
-            "isHorizontalAllowed": false,
-            "noAutoPayTo": false,
-            "displayedTitle": "",
-            "noQuickActions": false,
-            "enterTapped": false,
-            "enterSpun": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false
-          },
-          "Main_Character": {
-            "title": "Hero",
-            "isHidden": "no",
-            "height": 13,
-            "alignment": "START",
-            "noAutoPayTo": true,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "Hero",
-            "noQuickActions": true,
-            "enterTapped": false,
-            "enterSpun": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false
-          },
-          "Resource": {
-            "title": "Resource",
-            "isHidden": "yes",
-            "height": 13,
-            "alignment": "DECK",
-            "noAutoPayTo": true,
-            "isHorizontalAllowed": false,
-            "displayedTitle": "Resource Deck",
-            "noQuickActions": false,
-            "enterTapped": false,
-            "enterSpun": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": false,
-            "showHiddenCardInHistory": false
-          },
-          "Second_Character": {
-            "title": "Weapon",
-            "isHidden": "no",
-            "height": 13,
-            "alignment": "START",
-            "noAutoPayTo": true,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "Weapon",
-            "noQuickActions": true,
-            "enterTapped": false,
-            "enterSpun": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false
-          },
-          "Third_Character": {
-            "isHidden": "no",
-            "height": 13,
-            "alignment": "START"
-          }
-        },
-        "categoriesAlreadyOnBoard": [
-          "Resource",
-          "Main Character",
-          "Second Character",
-          "Third Character"
-        ]
-      },
-      "tokens": [],
-      "hideFacedDownCards": false,
-      "beforeGameStart": {
-        "initialBoardSetup": []
-      }
+        ],
+        "costCurveIgnoredTypes": [
+            "Tale"
+        ],
+        "deckRulesets": {
+            "Classic": {
+                "general": {
+                    "min": 40,
+                    "maxPerCard": 4
+                },
+                "categories": [
+                    {
+                        "category": "Tale",
+                        "min": 10,
+                        "max": 10,
+                        "maxPerCard": 4,
+                        "ignoreTotalCount": true
+                    },
+                    {
+                        "category": "Main Character",
+                        "min": 3,
+                        "max": 3,
+                        "maxPerCard": 1,
+                        "ignoreTotalCount": true
+                    }
+                ]
+            }
+        }
+    },
+    "gameplay": {
+        "Standard": {
+            "mulligan": {
+                "startingHandSize": 5,
+                "mulliganCycle": {
+                    "steps": [
+                        "toBottom",
+                        "draw"
+                    ],
+                    "selectionRange": {
+                        "min": 0,
+                        "max": 5
+                    }
+                },
+                "mulliganCount": {
+                    "max": 1,
+                    "min": 0
+                }
+            },
+            "newTurn": {
+                "drawOnStart": false,
+                "drawPerTurn": 1
+            },
+            "countersStartingValues": [
+                20
+            ],
+            "sections": {
+                "layout": {
+                    "direction": "column",
+                    "content": [
+                        {
+                            "direction": "row",
+                            "content": [
+                                {
+                                    "section": "MainCharacters",
+                                    "style": {
+                                        "width": "45vh"
+                                    }
+                                },
+                                {
+                                    "section": "Board"
+                                }
+                            ]
+                        },
+                        {
+                            "direction": "row",
+                            "isSymmetricalForOpponents": true,
+                            "content": [
+                                {
+                                    "section": "Tales",
+                                    "style": {
+                                        "width": "13vh"
+                                    }
+                                },
+                                {
+                                    "section": "Mana"
+                                },
+                                {
+                                    "section": "Items"
+                                },
+                                {
+                                    "section": "Plot"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "sectionsDict": {
+                    "Board": {
+                        "isHidden": "no",
+                        "height": 18,
+                        "alignment": "CENTER"
+                    },
+                    "Mana": {
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "START"
+                    },
+                    "Items": {
+                        "isHidden": "no",
+                        "height": 13,
+                        "alignment": "END"
+                    },
+                    "MainCharacters": {
+                        "isHidden": "no",
+                        "height": 18,
+                        "alignment": "START"
+                    },
+                    "Plot": {
+                        "isHidden": "opponent-only",
+                        "height": 13,
+                        "alignment": "START"
+                    },
+                    "Tales": {
+                        "isHidden": "yes",
+                        "height": 15,
+                        "alignment": "START"
+                    }
+                },
+                "categoriesAlreadyOnBoard": [
+                    "Main Characters",
+                    "Tale"
+                ]
+            },
+            "beforeGameStart": {
+                "initialBoardSetup": []
+            }
+        }
+    },
+    "cards": {
+        "dataUrl": "https://glassjoe-ols.github.io/TOME_Master/CardListTOME.json",
+        "cardBack": "https://glassjoe-ols.github.io/nedeth_master/cardback.jpg"
     }
-  },
-  "defaultRessources": {
-    "backgrounds": []
-  },
-  "customHelp": "hi",
-  "cards": {
-    "dataUrl": "https://glassjoe-ols.github.io/TOME_Master/CardListTOME.json",
-    "cardBack": "https://glassjoe-ols.github.io/nedeth_master/cardback.jpg"
-  }
 }
