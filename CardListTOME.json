@@ -6092,5 +6092,555 @@
         "Job": null,
         "ATK": "",
         "DEF": null
+    },
+    "279": {
+        "id": "279",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Chaos",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Chaos.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Chaos",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "280": {
+        "id": "280",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Chaos.1",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Chaos.1.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Chaos.1",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "281": {
+        "id": "281",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Chaos.2",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Chaos.2.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Chaos.2",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Chaos",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "282": {
+        "id": "282",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Discord",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Discord.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Discord",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "283": {
+        "id": "283",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Discord.1",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Discord.1.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Discord.1",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "284": {
+        "id": "284",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Discord.2",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Discord.2.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Discord.2",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Discord",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "285": {
+        "id": "285",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Monotone Tales",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Monotone%20Tales.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Monotone Tales",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "286": {
+        "id": "286",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Monotone Tales.1",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Monotone%20Tales.1.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Monotone Tales.1",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "287": {
+        "id": "287",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Monotone Tales.2",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Monotone%20Tales.2.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Monotone Tales.2",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Monotone",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "288": {
+        "id": "288",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Harmony",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Harmony.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Harmony",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "289": {
+        "id": "289",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Harmony.1",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Harmony.1.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Harmony.1",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "290": {
+        "id": "290",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Harmony.2",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Harmony.2.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Harmony.2",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Harmony",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "291": {
+        "id": "291",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Order",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Order.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Order",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "292": {
+        "id": "292",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Order.1",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Order.1.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Order.1",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "293": {
+        "id": "293",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "Tales of Order.2",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/Tales%20of%20Order.2.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "Tales of Order.2",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Order",
+        "Race": "Basic",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "294": {
+        "id": "294",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of Balance",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20Balance.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of Balance",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Chaos/Order",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "295": {
+        "id": "295",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of Death",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20Death.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of Death",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Discord/Chaos",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "296": {
+        "id": "296",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of the Underground",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20the%20Underground.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of the Underground",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Discord/Monotone",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "297": {
+        "id": "297",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of Exile",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20Exile.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of Exile",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Discord/Order",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "298": {
+        "id": "298",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of Nothing",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20Nothing.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of Nothing",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Monotone/Chaos",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "299": {
+        "id": "299",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of Time",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20Time.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of Time",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Monotone/Order",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "300": {
+        "id": "300",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of Love",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20Love.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of Love",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Harmony/Chaos",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "301": {
+        "id": "301",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of Potential",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20Potential.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of Potential",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Harmony/Discord",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "302": {
+        "id": "302",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of the Wind",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20the%20Wind.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of the Wind",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Harmony/Monotone",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
+    },
+    "303": {
+        "id": "303",
+        "isToken": false,
+        "face": {
+            "front": {
+                "name": "A Tale of Heroism",
+                "type": "Tale",
+                "cost": "None",
+                "image": "https://glassjoe-ols.github.io/TOME_Master/master%20set/A%20Tale%20of%20Heroism.png",
+                "isHorizontal": false
+            }
+        },
+        "name": "A Tale of Heroism",
+        "type": "Tale",
+        "cost": null,
+        "Tagwords": "",
+        "Class": "Harmony/Order",
+        "Race": "-",
+        "Job": null,
+        "ATK": "",
+        "DEF": null
     }
 }
